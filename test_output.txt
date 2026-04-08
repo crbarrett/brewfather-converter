@@ -1,0 +1,2724 @@
+Recipe: Shakespeare Wheat
+Author: @chrisrbarrett
+Style: Standard American Beer - American Wheat Beer
+Batch Size: 21.00 L
+Boil Size: 27.19 L
+Boil Time: 45 min
+OG: 1.051
+FG: 1.011
+ABV: 5.3%
+IBU: 27.3
+SRM/EBC: 4.2
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 2.00  from Canada
+    - Wheat Malt: 2.00  from Canada
+    - Munich I: 0.50  from Germany
+    - Carapils/Carafoam: 0.25  from Germany
+  Hops:
+    - Wild Loyalist: 56.00 , Aroma at 90 min (6.8% alpha)
+    - Perle: 14.00 , Boil at 45 min (8.0% alpha)
+    - Perle: 14.00 , Boil at 10 min (8.0% alpha)
+    - Chinook: 28.00 , Boil at 1 min (10.9% alpha)
+  Yeast:
+    - Voss Kveik (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 2.00  Mash
+    - Canning Salt (NaCl): 1.80  Mash
+    - Epsom Salt (MgSO4): 4.70  Mash
+    - Gypsum (CaSO4): 4.70  Mash
+    - Lactic Acid: 5.00  Mash
+
+Mash Schedule:
+  - Universal Mash
+      * Glucan/Protein Rest: 15 min at 0.0 
+      * Saccrification: 45 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+OG - 1.058, FG - 1.012, IBU - 37 RBR - 0.6, SRM - 4.3
+========================================================================
+
+Recipe: Best Coast Barleywine
+Author: @chrisrbarrett
+Style: Strong American Ale - American Barleywine
+Batch Size: 16.00 L
+Boil Size: 24.82 L
+Boil Time: 80 min
+OG: 1.089
+FG: 1.022
+ABV: 8.9%
+IBU: 53.1
+SRM/EBC: 11.8
+
+Ingredients:
+  Fermentables:
+    - Maris Otter Malt: 4.00  from UK
+    - BEST Caramel Hell: 1.00  from Germany
+    - Honey Malt: 0.50  from Canada
+    - Munich I: 0.50  from Germany
+    - Turbinado: 0.30  from UK
+    - Maltodextrin: 0.25  from US
+  Hops:
+    - Target: 28.00 , Boil at 65 min (11.0% alpha)
+    - Amarillo: 28.00 , Aroma at 45 min (9.2% alpha)
+    - East Kent Goldings (EKG): 28.00 , Boil at 5 min (5.0% alpha)
+    - Amarillo: 14.00 , Boil at 5 min (9.2% alpha)
+    - Amarillo: 28.00 , Dry Hop at 4 min (9.2% alpha)
+    - Amarillo: 14.00 , Mash at 0 min (9.2% alpha)
+  Yeast:
+    - Safale American (Ale, Dry) 2.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.50  Mash
+    - Calcium Chloride (CaCl2): 3.60  Mash
+    - Chalk (CaCO3): 0.50  Mash
+    - Epsom Salt (MgSO4): 1.80  Mash
+    - Gypsum (CaSO4): 1.80  Mash
+    - Phosphoric Acid: 10.00  Mash
+    - Whirlfloc: 0.50  Boil
+
+Mash Schedule:
+  - Medium fermentability
+      * Med. Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Targets are OG 1.100 FG 1.028 SRM 15 or so, and IBU 65.  Summit (maybe Target?), Amarillo, EKG, Cascade.
+========================================================================
+
+Recipe: C-Hop Kettle Sour
+Author: @chrisrbarrett
+Style: American Wild Ale - Mixed-Fermentation Sour Beer
+Batch Size: 21.00 L
+Boil Size: 27.19 L
+Boil Time: 45 min
+OG: 1.056
+FG: 1.016
+ABV: 5.3%
+IBU: 2.1
+SRM/EBC: 3.6
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 4.00  from Canada
+    - Carapils/Carafoam: 0.50  from Germany
+    - Oats, Flaked: 0.50  from US
+    - Wheat Flaked: 0.50  from US
+  Hops:
+    - Cascade: 28.00 , Aroma at 60 min (6.9% alpha)
+    - Cascade: 112.00 , Dry Hop at 5 min (6.9% alpha)
+  Yeast:
+    - Årset Kveik Blend (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 1.10  Mash
+    - Canning Salt (NaCl): 1.00  Mash
+    - Epsom Salt (MgSO4): 0.50  Mash
+    - Gypsum (CaSO4): 0.50  Mash
+    - Lactic Acid: 15.00  Mash
+    - Whirlfloc: 0.50  Boil
+
+Mash Schedule:
+  - High fermentability plus mash out
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+- Make 1L starter with 100 billion cells of lactobacillus (2 renew life ultimate tablets) using 100g of DME.  Rest for 24 hours around 40C, don't stir (don't oxygenate).
+- Adjust mash water to pH of around 5.0 to kickstart souring (20mL of lactic acid @ 88%), targeting 4.5 with grain.
+- Once mash is complete, bring to boil for 10 minutes to kill anything leftover from the grain mash.
+- Cool to around 40C and pitch starter (target is 200 billion cells, if lower add more capsules) in the 27L of wort.
+- Allow lacto to acidify for the next 48 hours, trying to maintain 35 C in temperature over that period.
+- Target is pH is 3.2.
+========================================================================
+
+Recipe: MacLennan's Bitter
+Author: @chrisrbarrett
+Style: British Bitter - Best Bitter
+Batch Size: 21.00 L
+Boil Size: 28.72 L
+Boil Time: 60 min
+OG: 1.046
+FG: 1.011
+ABV: 4.6%
+IBU: 35.2
+SRM/EBC: 9.0
+
+Ingredients:
+  Fermentables:
+    - Pale Malt, Maris Otter: 4.00  from UK
+    - Crystal Dark: 0.25  from UK
+  Hops:
+    - East Kent Goldings (EKG): 28.00 , Aroma at 90 min (5.0% alpha)
+    - Challenger: 21.00 , Boil at 60 min (7.5% alpha)
+    - Challenger: 7.00 , Boil at 30 min (7.5% alpha)
+    - East Kent Goldings (EKG): 56.00 , Dry Hop at 2 min (5.0% alpha)
+    - Challenger: 28.00 , Mash at 0 min (7.5% alpha)
+  Yeast:
+    - SafAle English Ale (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.70  Mash
+    - Calcium Chloride (CaCl2): 1.90  Mash
+    - Canning Salt (NaCl): 1.70  Mash
+    - Chalk (CaCO3): 0.50  Mash
+    - Epsom Salt (MgSO4): 4.40  Mash
+    - Gypsum (CaSO4): 4.50  Mash
+    - Phosphoric Acid: 10.00  Mash
+    - Whirlfloc: 0.50  Boil
+
+Mash Schedule:
+  - High fermentability
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+12 SRM, 33 IBU and in the 4.5% territory.  
+========================================================================
+
+Recipe: Dubbel Trubbel
+Author: @chrisrbarrett
+Style: Trappist Ale - Belgian Dubbel
+Batch Size: 21.00 L
+Boil Size: 30.17 L
+Boil Time: 75 min
+OG: 1.067
+FG: 1.010
+ABV: 7.5%
+IBU: 19.1
+SRM/EBC: 15.3
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 2.00  from Canada
+    - Pilsen Malt: 2.00  from Germany
+    - Munich I: 1.00  from Germany
+    - Biscuit: 0.50  from Germany
+    - Candi Syrup, D-45: 0.45  from US
+    - Special B: 0.25  from Belgium
+  Hops:
+    - Hallertauer Mittelfrueh: 28.00 , Boil at 60 min (4.0% alpha)
+    - Wild Loyalist: 28.00 , Boil at 1 min (5.4% alpha)
+    - Wild Loyalist: 28.00 , Mash at 0 min (5.4% alpha)
+  Yeast:
+    - West Abbey Ale (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 5.10  Mash
+    - Epsom Salt (MgSO4): 2.10  Mash
+    - Gypsum (CaSO4): 2.20  Mash
+    - Whirlfloc: 0.50  Boil
+
+Mash Schedule:
+  - High fermentability plus mash out
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 10 min at 0.0 
+========================================================================
+
+Recipe: Funfetti Sour
+Author: @chrisrbarrett
+Style: American Wild Ale - Mixed-Fermentation Sour Beer
+Batch Size: 21.00 L
+Boil Size: 27.19 L
+Boil Time: 45 min
+OG: 1.050
+FG: 1.009
+ABV: 5.3%
+IBU: 2.1
+SRM/EBC: 3.6
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 4.00  from Canada
+    - Carapils/Carafoam: 0.50  from Germany
+    - Oats, Flaked: 0.50  from US
+    - Wheat Flaked: 0.50  from US
+    - Milk Sugar (Lactose): 0.25  from US
+  Hops:
+    - Idaho #7: 28.00 , Aroma at 60 min (13.0% alpha)
+    - Idaho #7: 14.00 , Aroma at 30 min (13.0% alpha)
+    - Idaho #7: 98.00 , Dry Hop at 5 min (12.3% alpha)
+  Yeast:
+    - Safale American (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.70  Mash
+    - Calcium Chloride (CaCl2): 1.10  Mash
+    - Canning Salt (NaCl): 1.10  Mash
+    - Chalk (CaCO3): 0.50  Mash
+    - Epsom Salt (MgSO4): 4.50  Mash
+    - Gypsum (CaSO4): 9.00  Mash
+    - Lactic Acid: 15.00  Mash
+    - Almond Extract: 12.50  Secondary
+    - Vanilla Bean: 2.00  Secondary
+
+Mash Schedule:
+  - High fermentability plus mash out
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+- Make 1L starter with 100 billion cells of lactobacillus (2 renew life ultimate tablets) using 100g of DME.  Rest for 24 hours around 40C, don't stir (don't oxygenate).
+- Adjust mash water to pH of around 5.0 to kickstart souring (20mL of lactic acid @ 88%), targeting 4.5 with grain.
+- Once mash is complete, bring to boil for 10 minutes to kill anything leftover from the grain mash.
+- Cool to around 40C and pitch starter (target is 200 billion cells, if lower add more capsules) in the 27L of wort.
+- Allow lacto to acidify for the next 48 hours, trying to maintain 40C in temperature over that period.
+- Target is pH is 3.2.
+========================================================================
+
+Recipe: Raspberry Lambic
+Author: @chrisrbarrett
+Style: European Sour Ale - Fruit Lambic
+Batch Size: 17.00 L
+Boil Size: 24.27 L
+Boil Time: 60 min
+OG: 1.052
+FG: 1.010
+ABV: 5.5%
+IBU: 9.7
+SRM/EBC: 3.7
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 2.00  from Canada
+    - Wheat Malt: 1.50  from Canada
+    - Carapils/Carafoam: 0.50  from Germany
+  Hops:
+    - Cluster: 14.00 , Boil at 40 min (5.5% alpha)
+  Yeast:
+    - Voss Kveik (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 1.20  Mash
+    - Canning Salt (NaCl): 1.10  Mash
+    - Epsom Salt (MgSO4): 0.50  Mash
+    - Gypsum (CaSO4): 0.60  Mash
+    - Lactic Acid: 5.00  Mash
+    - Raspberries: 1.50  Secondary
+
+Mash Schedule:
+  - High fermentability
+      * Saccrification: 60 min at 0.0 
+
+Recipe Notes:
+This is a naturally soured beer attempt requiring 6 months of secondary.
+========================================================================
+
+Recipe: Black Eyed Susie
+Author: @chrisrbarrett
+Style: IPA - Black IPA
+Batch Size: 21.00 L
+Boil Size: 27.19 L
+Boil Time: 45 min
+OG: 1.052
+FG: 1.009
+ABV: 5.8%
+IBU: 58.4
+SRM/EBC: 28.4
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 4.00  from Canada
+    - Crystal Dark: 0.50  from UK
+    - Midnight Wheat Malt: 0.25  from US
+    - Turbinado: 0.25  from UK
+  Hops:
+    - Warrior: 28.00 , Boil at 60 min (15.0% alpha)
+    - Amarillo: 28.00 , Aroma at 60 min (9.2% alpha)
+    - Vic Secret: 84.00 , Dry Hop at 7 min (15.5% alpha)
+    - Amarillo: 14.00 , Boil at 5 min (9.2% alpha)
+    - Amarillo: 14.00 , Mash at 0 min (9.2% alpha)
+  Yeast:
+    - Safale American (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 2.60  Mash
+    - Epsom Salt (MgSO4): 5.60  Mash
+    - Gypsum (CaSO4): 9.90  Mash
+
+Mash Schedule:
+  - High fermentability
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Intent is more fruity flavoured IPA that is black (not Cascadian roastiness) with as deep a colour, but as light an FG as we can push.
+========================================================================
+
+Recipe: Smoked Porter
+Author: @chrisrbarrett
+Style: American Porter and Stout - American Porter
+Batch Size: 21.00 L
+Boil Size: 28.72 L
+Boil Time: 60 min
+OG: 1.059
+FG: 1.014
+ABV: 5.9%
+IBU: 40.8
+SRM/EBC: 32.7
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 3.00  from Canada
+    - Smoked Malt: 1.50  from Germany
+    - Munich I: 0.50  from Germany
+    - Chocolate Malt: 0.25  from UK
+    - Crystal Medium: 0.25  from UK
+    - Black Malt: 0.20  from UK
+  Hops:
+    - Chinook: 21.00 , Boil at 55 min (13.0% alpha)
+    - Willamette: 28.00 , Boil at 10 min (5.5% alpha)
+    - Chinook: 7.00 , Mash at 0 min (13.0% alpha)
+  Yeast:
+    - California Ale (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 1.30  Mash
+    - Calcium Chloride (CaCl2): 2.10  Mash
+    - Canning Salt (NaCl): 2.60  Mash
+    - Chalk (CaCO3): 1.20  Mash
+    - Epsom Salt (MgSO4): 4.20  Mash
+    - Gypsum (CaSO4): 2.20  Mash
+    - Phosphoric Acid: 20.00  Mash
+
+Mash Schedule:
+  - Medium fermentability
+      * Med. Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+========================================================================
+
+Recipe: Ballycastle Red Rye Ale
+Author: @chrisrbarrett
+Style: IPA - Rye IPA
+Batch Size: 21.00 L
+Boil Size: 28.72 L
+Boil Time: 60 min
+OG: 1.059
+FG: 1.014
+ABV: 6.0%
+IBU: 56.9
+SRM/EBC: 11.2
+
+Ingredients:
+  Fermentables:
+    - Pale Malt, 2-Row: 4.00  from US
+    - Rye Malt: 1.00  from Germany
+    - Caramel Rye: 0.25  from Germany
+    - Carapils/Carafoam: 0.25  from Germany
+    - Carared: 0.25  from Germany
+    - Chocolate Rye: 0.10  from Germany
+  Hops:
+    - Simcoe: 28.00 , Aroma at 60 min (13.0% alpha)
+    - Summit: 14.00 , Boil at 45 min (17.0% alpha)
+    - Summit: 14.00 , Boil at 15 min (17.0% alpha)
+    - Chinook: 28.00 , Boil at 5 min (13.0% alpha)
+    - Simcoe: 56.00 , Dry Hop at 4 min (13.0% alpha)
+    - Centennial: 28.00 , Mash at 0 min (10.0% alpha)
+  Yeast:
+    - Irish Ale (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.60  Mash
+    - Calcium Chloride (CaCl2): 1.90  Mash
+    - Canning Salt (NaCl): 1.80  Mash
+    - Chalk (CaCO3): 0.60  Mash
+    - Epsom Salt (MgSO4): 4.70  Mash
+    - Gypsum (CaSO4): 7.30  Mash
+    - Phosphoric Acid: 10.00  Mash
+    - Whirlfloc: 0.50  Boil
+
+Mash Schedule:
+  - Protein rest plus beta-glucanase rest with mash out
+      * Glucanase: 15 min at 0.0 
+      * Protein Rest: 15 min at 0.0 
+      * Saccrification: 40 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Nominally this beer is a red rye IPA in style, 49 IBUs and around 6.5% alcohol and uses summit, chinook and simcoe hops.  I believe I've seen it with centennial in place of the chinook as well.
+========================================================================
+
+Recipe: Spruce IPA
+Author: @chrisrbarrett
+Style: IPA - Specialty IPA
+Batch Size: 21.00 L
+Boil Size: 27.19 L
+Boil Time: 45 min
+OG: 1.055
+FG: 1.013
+ABV: 5.5%
+IBU: 39.2
+SRM/EBC: 11.6
+
+Ingredients:
+  Fermentables:
+    - Vienna: 3.50  from Germany
+    - Munich Light: 1.00  from Canada
+    - Caramunich III: 0.50  from Germany
+  Hops:
+    - Centennial: 14.00 , Boil at 60 min (10.0% alpha)
+    - Centennial: 14.00 , Boil at 40 min (10.0% alpha)
+    - Simcoe: 28.00 , Boil at 5 min (13.0% alpha)
+  Yeast:
+    - American West Coast Ale (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.60  Mash
+    - Calcium Chloride (CaCl2): 1.10  Mash
+    - Canning Salt (NaCl): 1.10  Mash
+    - Chalk (CaCO3): 0.60  Mash
+    - Epsom Salt (MgSO4): 4.60  Mash
+    - Gypsum (CaSO4): 9.10  Mash
+    - Phosphoric Acid: 20.00  Mash
+    - Spruce Shoots: 150.00  Mash
+    - Spruce Shoots: 60.00  Boil
+    - Whirlfloc: 0.50  Boil
+
+Mash Schedule:
+  - High fermentability
+      * Saccrification: 60 min at 0.0 
+      * Mast Out: 5 min at 0.0 
+========================================================================
+
+Recipe: Deep Slumber Hoppy Ale
+Author: @chrisrbarrett
+Style: IPA - New England IPA
+Batch Size: 21.00 L
+Boil Size: 28.72 L
+Boil Time: 60 min
+OG: 1.064
+FG: 1.011
+ABV: 7.0%
+IBU: 25.3
+SRM/EBC: 6.5
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 3.00  from Canada
+    - Vienna Malt: 2.00  from Germany
+    - Rolled Oats: 0.50 
+    - Honey: 0.28  from US
+    - Crystal Light: 0.25  from UK
+  Hops:
+    - Galaxy: 28.00 , Aroma at 60 min (14.0% alpha)
+    - Waimea: 28.00 , Aroma at 60 min (17.5% alpha)
+    - Centennial: 28.00 , Boil at 10 min (10.0% alpha)
+    - Galaxy: 7.00 , Boil at 5 min (14.0% alpha)
+    - Galaxy: 91.00 , Dry Hop at 3 min (14.0% alpha)
+    - Waimea: 28.00 , Dry Hop at 3 min (17.5% alpha)
+    - Galaxy: 14.00 , Mash at 0 min (14.0% alpha)
+  Yeast:
+    - Foggy London Ale (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 7.90  Mash
+    - Canning Salt (NaCl): 0.80  Mash
+    - Epsom Salt (MgSO4): 2.90  Mash
+    - Gypsum (CaSO4): 2.90  Mash
+
+Mash Schedule:
+  - High fermentability plus mash out
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 10 min at 0.0 
+
+Recipe Notes:
+Consider alternate yeast choices, this time out we'll treat it like an NEIPA.
+========================================================================
+
+Recipe: Bass Pale Ale Clone
+Author: @chrisrbarrett
+Style: Strong British Ale - Burton Ale
+Batch Size: 21.00 L
+Boil Size: 28.72 L
+Boil Time: 60 min
+OG: 1.051
+FG: 1.011
+ABV: 5.2%
+IBU: 40.3
+SRM/EBC: 14.7
+
+Ingredients:
+  Fermentables:
+    - Maris Otter Malt: 3.50  from UK
+    - Corn, Flaked: 1.00  from US
+    - Crystal Medium: 0.40  from UK
+    - Roasted Barley: 0.05  from UK
+  Hops:
+    - Northern Brewer: 28.00 , Boil at 55 min (8.5% alpha)
+    - Northern Brewer: 28.00 , Boil at 10 min (8.5% alpha)
+  Yeast:
+    - Burton Ale (Ale, Liquid) 1.00 
+
+Mash Schedule:
+  - High fermentability plus mash out
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Targets
+OG = 1.049 FG = 1.010
+IBU = 32 SRM = 17 ABV = 5.0%
+
+Northdown and Challenger in a single addition are the listed hops on the website.
+========================================================================
+
+Recipe: Winter Wheat Ale
+Author: @chrisrbarrett
+Style: German Wheat Beer - Dunkles Weissbier
+Batch Size: 21.00 L
+Boil Size: 28.72 L
+Boil Time: 60 min
+OG: 1.055
+FG: 1.011
+ABV: 5.8%
+IBU: 23.5
+SRM/EBC: 18.2
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 2.00  from Canada
+    - Wheat Malt: 1.50  from Canada
+    - Munich II: 0.50  from Germany
+    - Smoked Wheat: 0.50  from Germany
+    - Wheat Malt Dark: 0.50  from Germany
+    - Carafa Special III: 0.17  from Germany
+  Hops:
+    - Warrior: 7.00 , Boil at 60 min (15.0% alpha)
+    - Warrior: 7.00 , Boil at 10 min (15.0% alpha)
+    - Warrior: 14.00 , Mash at 0 min (15.0% alpha)
+  Yeast:
+    - German Ale/Kolsch (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 1.80  Mash
+    - Calcium Chloride (CaCl2): 2.30  Mash
+    - Canning Salt (NaCl): 1.80  Mash
+    - Chalk (CaCO3): 3.30  Mash
+    - Epsom Salt (MgSO4): 1.90  Mash
+    - Gypsum (CaSO4): 1.80  Mash
+    - Lactic Acid: 10.00  Mash
+
+Mash Schedule:
+  - Protein rest plus beta-glucanase rest with mash out
+      * Glucanase: 15 min at 0.0 
+      * Protein Rest: 15 min at 0.0 
+      * Saccrification: 30 min at 0.0 
+      * Mash Out: 10 min at 0.0 
+========================================================================
+
+Recipe: Tres Centeno
+Author: @chrisrbarrett
+Style: Amber Bitter European Beer - Vienna Lager
+Batch Size: 21.00 L
+Boil Size: 29.93 L
+Boil Time: 75 min
+OG: 1.047
+FG: 1.008
+ABV: 5.1%
+IBU: 26.3
+SRM/EBC: 14.1
+
+Ingredients:
+  Fermentables:
+    - Pilsner: 4.00  from Pakenham
+    - Rye Malt: 1.00  from Canada
+    - Caramel Rye: 0.50  from Germany
+    - Rye, Flaked: 0.25  from US
+    - Victory Malt (biscuit): 0.20  from US
+    - Chocolate Rye: 0.15  from Germany
+  Hops:
+    - Sterling: 28.00 , Boil at 60 min (7.5% alpha)
+  Yeast:
+    - Krispy (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 4.70  Mash
+    - Epsom Salt (MgSO4): 1.50  Mash
+    - Gypsum (CaSO4): 1.40  Mash
+
+Mash Schedule:
+  - Universal Mash
+      * Glucan/Protein Rest: 15 min at 0.0 
+      * Saccrification: 45 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+========================================================================
+
+Recipe: Rye Stout w/Coffee
+Author: @chrisrbarrett
+Style: Dark British Beer - Oatmeal Stout
+Batch Size: 21.00 L
+Boil Size: 28.73 L
+Boil Time: 60 min
+OG: 1.061
+FG: 1.018
+ABV: 5.6%
+IBU: 30.3
+SRM/EBC: 28.4
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 3.50  from Canada
+    - Caramel Rye: 1.00  from Germany
+    - Amber Malt: 0.50  from UK
+    - Victory Malt: 0.50  from US
+    - Chocolate Rye: 0.25  from Germany
+    - Turbinado: 0.25  from UK
+    - Rice Hulls: 0.20  from US
+    - Chocolate Malt: 0.05  from UK
+  Hops:
+    - Bramling Cross: 21.00 , Boil at 60 min (6.0% alpha)
+    - Bramling Cross: 14.00 , Aroma at 60 min (6.0% alpha)
+    - Mount Hood: 14.00 , Aroma at 60 min (6.0% alpha)
+    - Mount Hood: 21.00 , Boil at 15 min (6.0% alpha)
+    - Bramling Cross: 21.00 , Mash at 0 min (6.0% alpha)
+    - Mount Hood: 21.00 , Mash at 0 min (6.0% alpha)
+  Yeast:
+    - Nottingham Yeast (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.40  Mash
+    - Calcium Chloride (CaCl2): 0.40  Mash
+    - Canning Salt (NaCl): 0.20  Mash
+    - Chalk (CaCO3): 7.10  Mash
+    - Epsom Salt (MgSO4): 1.30  Mash
+    - Gypsum (CaSO4): 1.70  Mash
+    - Whirlfloc: 0.50  Boil
+    - Coffee (Ground): 70.00  Flameout
+    - Coffee: 1000.00  Bottling
+
+Mash Schedule:
+  - Universal Mash
+      * Glucan/Protein Rest: 15 min at 0.0 
+      * Saccrification: 45 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Idea is a spicy rye w/coffee feel.  Trying to complement the rye spice with a hop spice and coffee earth with hop earth.
+========================================================================
+
+Recipe: Toque Tuesday
+Author: @chrisrbarrett
+Style: Amber and Brown American Beer - American Amber Ale
+Batch Size: 21.00 L
+Boil Size: 28.44 L
+Boil Time: 60 min
+OG: 1.051
+FG: 1.011
+ABV: 5.2%
+IBU: 32.9
+SRM/EBC: 10.1
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 3.50  from Canada
+    - Carared: 0.75  from Germany
+    - Munich I: 0.50  from Germany
+    - Crystal Dark: 0.20  from UK
+  Hops:
+    - Cascade: 28.00 , Boil at 60 min (6.9% alpha)
+    - Centennial: 14.00 , Aroma at 60 min (10.0% alpha)
+    - Cascade: 14.00 , Aroma at 45 min (6.9% alpha)
+    - Simcoe: 28.00 , Aroma at 30 min (13.0% alpha)
+    - Cascade: 14.00 , Boil at 5 min (6.9% alpha)
+    - Simcoe: 56.00 , Dry Hop at 4 min (13.0% alpha)
+    - Centennial: 14.00 , Mash at 0 min (10.0% alpha)
+  Yeast:
+    - Safale American (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.60  Mash
+    - Calcium Chloride (CaCl2): 1.80  Mash
+    - Canning Salt (NaCl): 1.80  Mash
+    - Chalk (CaCO3): 0.60  Mash
+    - Epsom Salt (MgSO4): 4.60  Mash
+    - Gypsum (CaSO4): 7.10  Mash
+    - Whirlfloc: 0.50  Boil
+
+Mash Schedule:
+  - High fermentability
+      * Saccrification: 60 min at 0.0 
+
+Recipe Notes:
+5.5 ABV, 35 IBU, and 16 SRM are targets.  Hops should be piney and a little bit citrusy.
+========================================================================
+
+Recipe: Bush Telly Sparkling Ale
+Author: @chrisrbarrett
+Style: Pale Commonwealth Beer - Australian Sparkling Ale
+Batch Size: 21.00 L
+Boil Size: 28.48 L
+Boil Time: 60 min
+OG: 1.046
+FG: 1.009
+ABV: 4.9%
+IBU: 39.3
+SRM/EBC: 5.3
+
+Ingredients:
+  Fermentables:
+    - Pale Ale Malt: 3.00  from Canada
+    - Wheat Malt: 0.65  from Canada
+    - Carahell: 0.50  from Germany
+    - Sugar, Table (Sucrose): 0.25 
+  Hops:
+    - Eclipse: 15.00 , Aroma at 90 min (17.2% alpha)
+    - Galaxy: 15.00 , Aroma at 90 min (16.4% alpha)
+    - Super Pride: 4.50 , Boil at 60 min (14.2% alpha)
+    - Eclipse: 25.00 , Dry Hop at 5 min (17.2% alpha)
+    - Galaxy: 25.00 , Dry Hop at 5 min (16.4% alpha)
+  Yeast:
+    - Australian Ale Yeast (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 4.50  Mash
+    - Canning Salt (NaCl): 1.40  Mash
+    - Epsom Salt (MgSO4): 1.40  Mash
+    - Gypsum (CaSO4): 7.00  Mash
+    - Amylase Enzyme: 1.00  Primary
+
+Mash Schedule:
+  - Regular Mash
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Inspiration from here -> https://www.homebrewersassociation.org/homebrew-recipe/bush-telly-modern-australian-sparkling-ale/
+
+Consider brut-izing and upping hop profile.
+========================================================================
+
+Recipe: HopCaress IPA
+Author: @chrisrbarrett
+Style: Strong American Ale - Double IPA
+Batch Size: 21.00 L
+Boil Size: 27.28 L
+Boil Time: 45 min
+OG: 1.060
+FG: 1.008
+ABV: 6.8%
+IBU: 48.7
+SRM/EBC: 6.2
+
+Ingredients:
+  Fermentables:
+    - Pale Malt, 2-Row: 3.00  from US
+    - Vienna Malt: 2.00  from Germany
+    - Honey: 0.38  from US
+    - Crystal Light: 0.25  from UK
+  Hops:
+    - Amarillo: 28.00 , Aroma at 60 min (9.2% alpha)
+    - Mosaic: 14.00 , Aroma at 60 min (12.2% alpha)
+    - Glacier: 28.00 , Boil at 45 min (5.6% alpha)
+    - Mount Hood: 28.00 , Boil at 20 min (6.0% alpha)
+    - Amarillo: 14.00 , Boil at 5 min (9.2% alpha)
+    - Centennial: 14.00 , Boil at 5 min (10.0% alpha)
+    - Simcoe: 112.00 , Dry Hop at 4 min (13.0% alpha)
+    - Amarillo: 14.00 , Mash at 0 min (9.2% alpha)
+    - Centennial: 14.00 , Mash at 0 min (10.0% alpha)
+    - Mosaic: 14.00 , Mash at 0 min (12.2% alpha)
+  Yeast:
+    - American West Coast Ale (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 7.90  Mash
+    - Canning Salt (NaCl): 0.80  Mash
+    - Epsom Salt (MgSO4): 2.90  Mash
+    - Gypsum (CaSO4): 2.90  Mash
+
+Mash Schedule:
+  - Universal Mash
+      * Glucan/Protein Rest: 15 min at 0.0 
+      * Saccrification: 45 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Consider alternate yeast choices, this time out we'll treat it like an NEIPA.
+========================================================================
+
+Recipe: Diamond Peak Stout
+Author: @chrisrbarrett
+Style: American Porter and Stout - American Stout
+Batch Size: 21.00 L
+Boil Size: 28.72 L
+Boil Time: 60 min
+OG: 1.053
+FG: 1.014
+ABV: 5.1%
+IBU: 52.8
+SRM/EBC: 30.4
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 3.00  from Canada
+    - Munich I: 1.50  from Germany
+    - Carafa I: 0.25  from Germany
+    - Roasted Barley: 0.25  from UK
+    - Black Malt: 0.10  from UK
+  Hops:
+    - Cascade: 14.00 , Aroma at 60 min (6.9% alpha)
+    - Bravo: 14.00 , Boil at 50 min (15.5% alpha)
+    - Willamette: 14.00 , Aroma at 45 min (5.5% alpha)
+    - Bravo: 14.00 , Boil at 15 min (15.5% alpha)
+    - Willamette: 28.00 , Boil at 10 min (5.5% alpha)
+    - Cascade: 28.00 , Dry Hop at 3 min (11.8% alpha)
+    - Cascade: 14.00 , Mash at 0 min (6.9% alpha)
+    - Willamette: 14.00 , Mash at 0 min (5.5% alpha)
+  Yeast:
+    - Safale American (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 1.30  Mash
+    - Calcium Chloride (CaCl2): 4.00  Mash
+    - Canning Salt (NaCl): 3.90  Mash
+    - Chalk (CaCO3): 1.30  Mash
+    - Epsom Salt (MgSO4): 4.70  Mash
+    - Gypsum (CaSO4): 4.70  Mash
+    - Phosphoric Acid: 10.00  Mash
+    - Sodium Metabisulfite (Na2S2O5): 0.99  Mash
+
+Mash Schedule:
+  - Medium fermentability
+      * Sacc.: 10 min at 0.0 
+      * Med. Saccrification: 45 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+All grain clone of Sierra Nevada Stout.  This should be Cascade, Bravo, Yakima, and Golding hops.  Mash is nominally; two-row, caramelized malts (C60?), munich, chocolate, carafa, black and roasted barley.  5.8% abv and 50 IBU, 15.4 -> 5.0 plato.
+========================================================================
+
+Recipe: It's Spelt Grisette
+Author: @chrisrbarrett
+Style: Strong Belgian Ale - Saison
+Batch Size: 21.00 L
+Boil Size: 29.27 L
+Boil Time: 70 min
+OG: 1.038
+FG: 1.002
+ABV: 4.7%
+IBU: 17.8
+SRM/EBC: 2.9
+
+Ingredients:
+  Fermentables:
+    - Pilsner: 2.00  from Germany
+    - Spelt Malt: 1.00  from Germany
+    - Wheat Red Malt: 0.50  from US
+  Hops:
+    - Pacifica: 21.00 , Boil at 60 min (5.5% alpha)
+    - Pacifica: 7.00 , Aroma at 60 min (5.5% alpha)
+    - Pacifica: 70.00 , Dry Hop at 1 min (5.5% alpha)
+    - Pacifica: 14.00 , Mash at 0 min (5.5% alpha)
+  Yeast:
+    - Bartleby (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.60  Mash
+    - Calcium Chloride (CaCl2): 1.20  Mash
+    - Canning Salt (NaCl): 1.10  Mash
+    - Chalk (CaCO3): 0.60  Mash
+    - Epsom Salt (MgSO4): 4.80  Mash
+    - Gypsum (CaSO4): 9.50  Mash
+    - Phosphoric Acid: 15.00  Mash
+    - Whirlfloc: 0.50  Boil
+
+Mash Schedule:
+  - Universal Mash
+      * Glucan/Protein Rest: 20 min at 0.0 
+      * Saccrification: 40 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Super light bodied, but fresh and quaffable beer for summer drinking.
+========================================================================
+
+Recipe: Fortunator Doppelbock
+Author: @chrisrbarrett
+Style: Strong European Beer - Doppelbock
+Batch Size: 21.00 L
+Boil Size: 28.72 L
+Boil Time: 60 min
+OG: 1.070
+FG: 1.017
+ABV: 6.9%
+IBU: 25.1
+SRM/EBC: 17.9
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 4.00  from Canada
+    - Munich II: 1.00  from Germany
+    - Wheat Malt Pale: 1.00  from Germany
+    - Caramunich III: 0.50  from Germany
+    - Chocolate Malt: 0.12  from UK
+  Hops:
+    - Hallertauer Mittelfrueh: 28.00 , Boil at 55 min (4.0% alpha)
+    - Hallertauer Mittelfrueh: 28.00 , Boil at 35 min (4.0% alpha)
+    - Hallertauer Mittelfrueh: 28.00 , Boil at 5 min (4.0% alpha)
+  Yeast:
+    - German Lager (Lager, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 1.20  Mash
+    - Calcium Chloride (CaCl2): 1.90  Mash
+    - Canning Salt (NaCl): 1.90  Mash
+    - Chalk (CaCO3): 1.20  Mash
+    - Epsom Salt (MgSO4): 1.40  Mash
+    - Gypsum (CaSO4): 1.40  Mash
+    - Phosphoric Acid: 20.00  Mash
+
+Mash Schedule:
+  - Protein rest plus beta-glucanase rest with mash out
+      * Glucanase: 15 min at 0.0 
+      * Protein Rest: 15 min at 0.0 
+      * Saccrification: 40 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Clone of Celebrator Doppelbock.  ABV 6.7%, 24 IBU, OG 1.074.  Winter bock style.
+========================================================================
+
+Recipe: Moe's Brut IPA
+Author: @chrisrbarrett
+Style: IPA - Brut IPA
+Batch Size: 21.00 L
+Boil Size: 28.44 L
+Boil Time: 60 min
+OG: 1.051
+FG: 1.004
+ABV: 6.1%
+IBU: 11.8
+SRM/EBC: 3.0
+
+Ingredients:
+  Fermentables:
+    - Pilsner: 3.50  from Germany
+    - Corn, Flaked: 0.50  from US
+    - Corn Sugar (Dextrose): 0.25  from US
+    - Wheat Malt: 0.25  from Canada
+  Hops:
+    - Centennial: 14.00 , Aroma at 90 min (10.0% alpha)
+    - Columbus (Tomahawk): 14.00 , Aroma at 90 min (14.0% alpha)
+    - Cascade: 28.00 , Dry Hop at 1 min (11.8% alpha)
+    - Centennial: 28.00 , Dry Hop at 1 min (10.0% alpha)
+    - Columbus (Tomahawk): 28.00 , Dry Hop at 1 min (14.0% alpha)
+    - Centennial: 14.00 , Mash at 0 min (10.0% alpha)
+    - Columbus (Tomahawk): 14.00 , Mash at 0 min (14.0% alpha)
+  Yeast:
+    - Voss Kveik (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Amylase Enzyme: 0.50  Mash
+    - Calcium Chloride (CaCl2): 7.20  Mash
+    - Canning Salt (NaCl): 0.70  Mash
+    - Epsom Salt (MgSO4): 2.60  Mash
+    - Gypsum (CaSO4): 2.70  Mash
+    - Amylase Enzyme: 0.50  Flameout
+
+Mash Schedule:
+  - High fermentability plus mash out
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+========================================================================
+
+Recipe: Biere de Mars
+Author: @chrisrbarrett
+Style: Belgian Ale - Bière de Garde
+Batch Size: 21.00 L
+Boil Size: 30.17 L
+Boil Time: 75 min
+OG: 1.059
+FG: 1.012
+ABV: 6.2%
+IBU: 23.4
+SRM/EBC: 10.2
+
+Ingredients:
+  Fermentables:
+    - BEST Pilsen: 4.50  from Germany
+    - BEST Munich: 0.50  from Germany
+    - Smoked Malt: 0.40  from Germany
+    - Chocolate Wheat: 0.10  from Germany
+  Hops:
+    - Barbe Rouge: 21.00 , Aroma at 60 min (8.5% alpha)
+    - Barbe Rouge: 14.00 , Boil at 30 min (8.5% alpha)
+    - Barbe Rouge: 21.00 , Boil at 10 min (8.5% alpha)
+    - Barbe Rouge: 42.00 , Dry Hop at 4 min (8.5% alpha)
+    - Barbe Rouge: 14.00 , Mash at 0 min (8.5% alpha)
+  Yeast:
+    - German Ale (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 2.00  Mash
+    - Calcium Chloride (CaCl2): 2.50  Mash
+    - Canning Salt (NaCl): 2.00  Mash
+    - Epsom Salt (MgSO4): 2.00  Mash
+    - Gypsum (CaSO4): 2.10  Mash
+
+Mash Schedule:
+  - Short High Fermentability Mash w/Mash Out
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Turning an alt into a biere de mars to find a vehicle for some barbe rouge
+========================================================================
+
+Recipe: Other Worldly Black IPA
+Author: @chrisrbarrett
+Style: IPA - Black IPA
+Batch Size: 21.00 L
+Boil Size: 27.19 L
+Boil Time: 45 min
+OG: 1.053
+FG: 1.010
+ABV: 5.8%
+IBU: 59.3
+SRM/EBC: 29.5
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 4.00  from Canada
+    - Crystal Dark: 0.50  from UK
+    - Candi Syrup, D-90: 0.45  from US
+    - Midnight Wheat Malt: 0.23  from US
+  Hops:
+    - Green Bullet: 14.00 , Aroma at 60 min (13.5% alpha)
+    - Green Bullet: 28.00 , Boil at 45 min (13.5% alpha)
+    - Ekuanot: 14.00 , Boil at 5 min (15.0% alpha)
+    - Nelson Sauvin: 84.00 , Dry Hop at 4 min (12.0% alpha)
+    - Ekuanot: 14.00 , Mash at 0 min (15.0% alpha)
+    - Green Bullet: 14.00 , Mash at 0 min (13.5% alpha)
+  Yeast:
+    - New England (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 1.50  Mash
+    - Canning Salt (NaCl): 0.80  Mash
+    - Epsom Salt (MgSO4): 5.50  Mash
+    - Gypsum (CaSO4): 10.60  Mash
+
+Mash Schedule:
+  - High fermentability plus mash out
+      * Saccrification: 55 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Intent is more fruity flavoured IPA that is black (not Cascadian roastiness), this time focus on fruit and berry flavoured hops and a yeast to supplement.
+========================================================================
+
+Recipe: Summer Brew
+Author: @chrisrbarrett
+Style: Specialty Beer - Experimental Beer
+Batch Size: 16.00 L
+Boil Size: 24.06 L
+Boil Time: 70 min
+OG: 1.055
+FG: 1.008
+ABV: 8.9%
+IBU: 21.5
+SRM/EBC: 5.2
+
+Ingredients:
+  Fermentables:
+    - Pale Malt: 3.50  from Germany
+    - Acidulated: 0.50  from Germany
+    - Corn Sugar (Dextrose): 0.50  from US
+    - Honey: 0.50  from US
+  Hops:
+    - Perle: 14.00 , Boil at 60 min (8.0% alpha)
+    - Perle: 14.00 , Mash at 0 min (8.0% alpha)
+  Yeast:
+    - SafBrew Specialty Ale (Ale, Dry) 1.00 
+    - Safcider (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Whirlfloc: 0.50  Boil
+    - Coriander Seed: 15.00  Boil
+    - Betonite: 5.00  Primary
+
+Mash Schedule:
+  - Universal Mash
+      * Glucan/Protein Rest: 30 min at 0.0 
+      * Saccrification: 30 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+========================================================================
+
+Recipe: Bad Santa Wee Heavy
+Author: @chrisrbarrett
+Style: Strong British Ale - Wee Heavy
+Batch Size: 21.00 L
+Boil Size: 28.72 L
+Boil Time: 60 min
+OG: 1.069
+FG: 1.020
+ABV: 6.4%
+IBU: 30.4
+SRM/EBC: 17.8
+
+Ingredients:
+  Fermentables:
+    - Pale Malt Maris Otter: 4.00  from UK
+    - Munich II: 1.00  from Germany
+    - Carahell: 0.50  from Germany
+    - Maple Syrup: 0.50  from US
+    - Caramel / Crystal 40L: 0.25  from American
+    - Chocolate Malt: 0.12  from UK
+  Hops:
+    - Target: 14.00 , Boil at 60 min (11.0% alpha)
+    - Target: 14.00 , Boil at 30 min (11.0% alpha)
+  Yeast:
+    - Scottish Ale (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.60  Mash
+    - Calcium Chloride (CaCl2): 4.10  Mash
+    - Chalk (CaCO3): 0.60  Mash
+    - Epsom Salt (MgSO4): 4.50  Mash
+    - Gypsum (CaSO4): 4.50  Mash
+    - Dried Cherries: 0.65  Primary
+    - Cinnamon Stick: 0.50  Secondary
+    - Vanilla Bean: 2.00  Secondary
+
+Mash Schedule:
+  - Medium fermentability
+      * Med. Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Original John Zelanzy BYO recipe converted for my "system" and toned down abv for advanced consumption techniques.
+========================================================================
+
+Recipe: Fuller's 1845 Clone
+Author: @chrisrbarrett
+Style: Strong British Ale - Old Ale
+Batch Size: 21.00 L
+Boil Size: 29.93 L
+Boil Time: 75 min
+OG: 1.056
+FG: 1.015
+ABV: 5.4%
+IBU: 42.6
+SRM/EBC: 14.0
+
+Ingredients:
+  Fermentables:
+    - Maris Otter Malt: 4.50  from UK
+    - Amber Malt: 0.50  from UK
+    - Crystal Light: 0.50  from UK
+    - Chocolate Malt: 0.05  from UK
+  Hops:
+    - East Kent Goldings (EKG): 28.00 , Boil at 75 min (5.0% alpha)
+    - East Kent Goldings (EKG): 14.00 , Aroma at 60 min (5.0% alpha)
+    - East Kent Goldings (EKG): 28.00 , Boil at 30 min (5.0% alpha)
+    - East Kent Goldings (EKG): 28.00 , Boil at 15 min (5.0% alpha)
+    - East Kent Goldings (EKG): 14.00 , Mash at 0 min (5.0% alpha)
+  Yeast:
+    - British Ale Yeast (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.60  Mash
+    - Calcium Chloride (CaCl2): 2.70  Mash
+    - Canning Salt (NaCl): 2.60  Mash
+    - Chalk (CaCO3): 0.60  Mash
+    - Epsom Salt (MgSO4): 2.20  Mash
+    - Gypsum (CaSO4): 2.30  Mash
+    - Phosphoric Acid: 10.00  Mash
+    - Whirlfloc: 0.50  Boil
+
+Mash Schedule:
+  - High fermentability plus mash out
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 10 min at 0.0 
+========================================================================
+
+Recipe: Amazon Old Ale
+Author: @chrisrbarrett
+Style: Strong British Ale - Old Ale
+Batch Size: 21.00 L
+Boil Size: 29.67 L
+Boil Time: 75 min
+OG: 1.065
+FG: 1.019
+ABV: 6.0%
+IBU: 42.3
+SRM/EBC: 20.0
+
+Ingredients:
+  Fermentables:
+    - Maris Otter Malt: 4.50  from UK
+    - Amber Malt: 0.50  from UK
+    - Crystal Light: 0.50  from UK
+    - Treacle: 0.45  from UK
+    - Chocolate Malt: 0.05  from UK
+  Hops:
+    - Willamette: 14.00 , Aroma at 90 min (5.5% alpha)
+    - East Kent Goldings (EKG): 28.00 , Boil at 75 min (5.0% alpha)
+    - East Kent Goldings (EKG): 28.00 , Boil at 30 min (5.0% alpha)
+    - East Kent Goldings (EKG): 28.00 , Boil at 15 min (5.0% alpha)
+    - Willamette: 14.00 , Mash at 0 min (5.5% alpha)
+  Yeast:
+    - SafAle English Ale (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.60  Mash
+    - Calcium Chloride (CaCl2): 2.70  Mash
+    - Canning Salt (NaCl): 2.60  Mash
+    - Chalk (CaCO3): 0.60  Mash
+    - Epsom Salt (MgSO4): 2.20  Mash
+    - Gypsum (CaSO4): 2.30  Mash
+    - Phosphoric Acid: 10.00  Mash
+
+Mash Schedule:
+  - High fermentability plus mash out
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+========================================================================
+
+Recipe: 1902 Whitbread IPA
+Author: @ron.pattinson
+Style: Pale Commonwealth Beer - English IPA
+Batch Size: 21.00 L
+Boil Size: 28.68 L
+Boil Time: 60 min
+OG: 1.050
+FG: 1.008
+ABV: 5.5%
+IBU: 63.5
+SRM/EBC: 5.1
+
+Ingredients:
+  Fermentables:
+    - Maris Otter Malt: 3.25  from UK
+    - Pale Malt, 6-Row: 0.75  from US
+    - Demerara Sugar: 0.40  from UK
+    - Crystal Light: 0.10  from UK
+  Hops:
+    - East Kent Goldings (EKG): 42.00 , Boil at 75 min (5.0% alpha)
+    - East Kent Goldings (EKG): 14.00 , Aroma at 60 min (5.0% alpha)
+    - East Kent Goldings (EKG): 42.00 , Boil at 45 min (5.0% alpha)
+    - East Kent Goldings (EKG): 28.00 , Boil at 15 min (5.0% alpha)
+    - East Kent Goldings (EKG): 14.00 , Mash at 0 min (5.0% alpha)
+  Yeast:
+    - British Ale Yeast (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.60  Mash
+    - Calcium Chloride (CaCl2): 1.90  Mash
+    - Canning Salt (NaCl): 1.80  Mash
+    - Chalk (CaCO3): 0.60  Mash
+    - Epsom Salt (MgSO4): 4.70  Mash
+    - Gypsum (CaSO4): 7.40  Mash
+    - Phosphoric Acid: 15.00  Mash
+
+Mash Schedule:
+  - Medium fermentability
+      * Med. Saccrification: 55 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+========================================================================
+
+Recipe: Fennec Alt
+Author: @chrisrbarrett
+Style: Amber Bitter European Beer - Altbier
+Batch Size: 21.00 L
+Boil Size: 30.17 L
+Boil Time: 75 min
+OG: 1.048
+FG: 1.013
+ABV: 4.6%
+IBU: 35.5
+SRM/EBC: 12.2
+
+Ingredients:
+  Fermentables:
+    - Pilsner: 3.50  from Germany
+    - Caramunich I: 0.50  from Germany
+    - Smoked Malt: 0.30  from Germany
+    - Chocolate Wheat: 0.10  from Germany
+  Hops:
+    - Hallertauer Mittelfrueh: 28.00 , Boil at 65 min (4.0% alpha)
+    - Saaz: 14.00 , Aroma at 60 min (3.8% alpha)
+    - Perle: 28.00 , Boil at 20 min (8.0% alpha)
+    - Saaz: 14.00 , Mash at 0 min (3.8% alpha)
+  Yeast:
+    - Dusseldorf Alt Yeast (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 1.70  Mash
+    - Calcium Chloride (CaCl2): 2.10  Mash
+    - Canning Salt (NaCl): 1.70  Mash
+    - Epsom Salt (MgSO4): 1.80  Mash
+    - Gypsum (CaSO4): 1.70  Mash
+    - Lactic Acid: 5.00  Mash
+
+Mash Schedule:
+  - Short High Fermentability Mash w/Mash Out
+      * Saccrification: 45 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Mixing a little Im Fuchschen smokiness into a Zum Uerige recipe.
+========================================================================
+
+Recipe: Sumac Saison
+Author: @chrisrbarrett
+Style: Strong Belgian Ale - Saison
+Batch Size: 21.00 L
+Boil Size: 29.27 L
+Boil Time: 70 min
+OG: 1.049
+FG: 1.008
+ABV: 5.4%
+IBU: 19.2
+SRM/EBC: 4.7
+
+Ingredients:
+  Fermentables:
+    - Pilsner: 2.00  from Germany
+    - Wheat Malt: 1.50  from Canada
+    - Carapils/Carafoam: 0.50  from Germany
+    - Munich I: 0.50  from Germany
+  Hops:
+    - East Kent Goldings (EKG): 28.00 , Boil at 60 min (5.0% alpha)
+    - East Kent Goldings (EKG): 14.00 , Aroma at 30 min (5.0% alpha)
+    - East Kent Goldings (EKG): 14.00 , Mash at 0 min (5.0% alpha)
+  Yeast:
+    - Farmhouse Ale (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 2.40  Mash
+    - Epsom Salt (MgSO4): 1.90  Mash
+    - Gypsum (CaSO4): 1.90  Mash
+    - Lactic Acid: 5.00  Mash
+    - Sumac Berries: 400.00  Boil
+    - Sumac Berries: 200.00  Secondary
+
+Mash Schedule:
+  - Universal Mash
+      * Glucan/Protein Rest: 20 min at 0.0 
+      * Saccrification: 40 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Actual SRM is more in the 9-10 range (by eye) a light coppery colour.
+========================================================================
+
+Recipe: Royal Mile Golden Ale
+Author: @chrisrbarrett
+Style: Pale Commonwealth Beer - British Golden Ale
+Batch Size: 21.00 L
+Boil Size: 27.19 L
+Boil Time: 45 min
+OG: 1.045
+FG: 1.009
+ABV: 4.7%
+IBU: 25.8
+SRM/EBC: 4.6
+
+Ingredients:
+  Fermentables:
+    - Pale Malt, Golden Promise: 3.30  from UK
+    - Demerara Sugar: 0.38  from UK
+    - Wheat Unmalted: 0.15  from US
+    - Crystal Light: 0.07  from UK
+  Hops:
+    - Fuggles: 14.00 , Boil at 60 min (4.5% alpha)
+    - Fuggles: 14.00 , Boil at 25 min (4.5% alpha)
+    - Styrian Goldings: 14.00 , Boil at 10 min (5.4% alpha)
+    - Willamette: 14.00 , Boil at 10 min (5.5% alpha)
+    - Willamette: 84.00 , Dry Hop at 7 min (5.5% alpha)
+    - Styrian Goldings: 14.00 , Mash at 0 min (5.4% alpha)
+    - Willamette: 14.00 , Mash at 0 min (5.5% alpha)
+  Yeast:
+    - SafAle English Ale (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.70  Mash
+    - Calcium Chloride (CaCl2): 1.80  Mash
+    - Canning Salt (NaCl): 1.70  Mash
+    - Chalk (CaCO3): 0.50  Mash
+    - Epsom Salt (MgSO4): 4.40  Mash
+    - Gypsum (CaSO4): 6.90  Mash
+    - Phosphoric Acid: 10.00  Mash
+
+Mash Schedule:
+  - High fermentability plus mash out
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+========================================================================
+
+Recipe: Loyalist Amber Lager
+Author: @chrisrbarrett
+Style: Czech Lager - Czech Amber Lager
+Batch Size: 21.00 L
+Boil Size: 29.27 L
+Boil Time: 70 min
+OG: 1.050
+FG: 1.011
+ABV: 5.1%
+IBU: 25.8
+SRM/EBC: 15.5
+
+Ingredients:
+  Fermentables:
+    - Pilsen Malt: 3.50  from Germany
+    - Caramunich II: 0.50  from Germany
+    - Munich I: 0.50  from Germany
+    - Wheat Malt black: 0.07  from Germany
+  Hops:
+    - Cluster: 14.00 , Boil at 60 min (5.5% alpha)
+    - Cluster: 14.00 , Boil at 20 min (5.5% alpha)
+    - Cluster: 14.00 , Boil at 10 min (5.5% alpha)
+    - Wild Loyalist: 14.00 , Boil at 5 min (5.4% alpha)
+    - Wild Loyalist: 28.00 , Dry Hop at 5 min (5.4% alpha)
+    - Cluster: 14.00 , Mash at 0 min (5.5% alpha)
+    - Wild Loyalist: 14.00 , Mash at 0 min (5.4% alpha)
+  Yeast:
+    - Krispy (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 1.10  Mash
+    - Calcium Chloride (CaCl2): 2.70  Mash
+    - Canning Salt (NaCl): 2.70  Mash
+    - Chalk (CaCO3): 0.90  Mash
+    - Epsom Salt (MgSO4): 0.60  Mash
+    - Gypsum (CaSO4): 0.60  Mash
+    - Phosphoric Acid: 5.00  Mash
+
+Mash Schedule:
+  - Short High Fermentability Mash w/Mash Out
+      * Saccrification: 15 min at 0.0 
+      * Dextrinization: 35 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Czech dark and fake lager style.
+========================================================================
+
+Recipe: Galaxy on Sale
+Author: @chrisrbarrett
+Style: Strong American Ale - Double IPA
+Batch Size: 21.00 L
+Boil Size: 27.84 L
+Boil Time: 60 min
+OG: 1.063
+FG: 1.011
+ABV: 6.8%
+IBU: 64.6
+SRM/EBC: 6.5
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 3.00  from Canada
+    - Pilsner: 2.00  from Germany
+    - Honey: 0.45  from US
+    - Crystal Light: 0.33  from UK
+    - Barley, Flaked: 0.25  from US
+  Hops:
+    - Amarillo: 28.00 , Aroma at 90 min (9.2% alpha)
+    - Galaxy: 28.00 , Aroma at 60 min (16.4% alpha)
+    - Target: 14.00 , Boil at 45 min (11.0% alpha)
+    - Target: 14.00 , Boil at 15 min (11.0% alpha)
+    - Amarillo: 14.00 , Boil at 10 min (9.2% alpha)
+    - Galaxy: 84.00 , Dry Hop at 7 min (16.4% alpha)
+    - Citra: 56.00 , Dry Hop at 4 min (13.5% alpha)
+    - Galaxy: 28.00 , Mash at 0 min (16.4% alpha)
+    - Amarillo: 14.00 , Mash at 0 min (9.2% alpha)
+    - Citra: 14.00 , Mash at 0 min (13.5% alpha)
+  Yeast:
+    - Verdant IPA (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 7.60  Mash
+    - Canning Salt (NaCl): 0.80  Mash
+    - Epsom Salt (MgSO4): 2.70  Mash
+    - Gypsum (CaSO4): 2.80  Mash
+    - Phosphoric Acid: 5.00  Mash
+
+Mash Schedule:
+  - Short High Fermentability Mash w/Mash Out
+      * Saccrification: 45 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+This time galaxy was on sale and there's leftover citra.  Amarillo still seems like a good bet.
+========================================================================
+
+Recipe: Oh Mein M Hopfenweisse
+Author: @chrisrbarrett
+Style: Standard American Beer - American Wheat Beer
+Batch Size: 21.00 L
+Boil Size: 29.27 L
+Boil Time: 70 min
+OG: 1.056
+FG: 1.009
+ABV: 6.1%
+IBU: 28.1
+SRM/EBC: 4.6
+
+Ingredients:
+  Fermentables:
+    - Pilsner: 2.50  from Germany
+    - Wheat Malt White: 2.00  from US
+    - Wheat Malt Dark: 0.50  from Germany
+  Hops:
+    - Perle: 28.00 , Boil at 30 min (8.0% alpha)
+    - Hallertau Blanc: 42.00 , Dry Hop at 5 min (10.5% alpha)
+    - Amarillo: 28.00 , Dry Hop at 5 min (9.2% alpha)
+    - Mandarina Bavaria: 28.00 , Dry Hop at 5 min (8.5% alpha)
+    - Willamette: 28.00 , Mash at 0 min (5.5% alpha)
+    - Hallertau Blanc: 14.00 , Mash at 0 min (10.5% alpha)
+  Yeast:
+    - Weihenstephan Weizen (Wheat, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 2.10  Mash
+    - Calcium Chloride (CaCl2): 1.70  Mash
+    - Canning Salt (NaCl): 2.00  Mash
+    - Chalk (CaCO3): 1.70  Mash
+    - Epsom Salt (MgSO4): 4.70  Mash
+    - Gypsum (CaSO4): 1.80  Mash
+    - Lactic Acid: 10.00  Mash
+
+Mash Schedule:
+  - Universal Mash
+      * Glucan/Protein Rest: 20 min at 0.0 
+      * Saccrification: 40 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Partial mash clone of Brooklyn/Schneider Hopfenweisse for my "system".  Hop listing for the beer are normally; Willamette, Cascade, Palisade, Amarillo.  Minor homage to Dum Dum Girls.
+========================================================================
+
+Recipe: Patent Pending Oat Stout
+Author: @chrisrbarrett
+Style: Dark British Beer - Oatmeal Stout
+Batch Size: 21.00 L
+Boil Size: 28.72 L
+Boil Time: 60 min
+OG: 1.047
+FG: 1.013
+ABV: 4.5%
+IBU: 25.1
+SRM/EBC: 27.4
+
+Ingredients:
+  Fermentables:
+    - Maris Otter Malt: 2.50  from UK
+    - BEST Munich: 0.50  from Germany
+    - Biscuit: 0.50  from Germany
+    - Oats, Flaked: 0.50  from US
+    - Caramel Malt 40L: 0.25  from US
+    - Chocolate Malt: 0.15  from UK
+    - Midnight Wheat Malt: 0.15  from US
+    - Rice Hulls: 0.12  from US
+  Hops:
+    - East Kent Goldings (EKG): 28.00 , Boil at 60 min (5.0% alpha)
+    - Willamette: 28.00 , Boil at 10 min (5.5% alpha)
+  Yeast:
+    - SafAle English Ale (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 1.30  Mash
+    - Calcium Chloride (CaCl2): 2.10  Mash
+    - Canning Salt (NaCl): 2.60  Mash
+    - Chalk (CaCO3): 1.20  Mash
+    - Epsom Salt (MgSO4): 4.30  Mash
+    - Gypsum (CaSO4): 2.10  Mash
+    - Phosphoric Acid: 10.00  Mash
+    - Whirlfloc: 0.50  Boil
+
+Mash Schedule:
+  - Combo glucan and protein rest with conversion and mash out
+      * Beta and Protein Rest: 20 min at 0.0 
+      * Saccrification: 40 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Targets OG 1.055, FG 1.015, IBU 30, SRM 35
+========================================================================
+
+Recipe: Single-Minded Ale
+Author: @chrisrbarrett
+Style: IPA - American IPA
+Batch Size: 21.00 L
+Boil Size: 27.19 L
+Boil Time: 45 min
+OG: 1.057
+FG: 1.011
+ABV: 6.1%
+IBU: 37.1
+SRM/EBC: 9.8
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 2.50  from Canada
+    - Vienna Malt: 2.50  from Germany
+    - Crystal Medium: 0.45  from UK
+  Hops:
+    - Centennial: 7.00 , Aroma at 60 min (10.0% alpha)
+    - Centennial: 14.00 , Boil at 45 min (10.0% alpha)
+    - Centennial: 7.00 , Boil at 30 min (10.0% alpha)
+    - Centennial: 14.00 , Boil at 20 min (10.0% alpha)
+    - Centennial: 14.00 , Boil at 5 min (10.0% alpha)
+    - Centennial: 98.00 , Dry Hop at 5 min (10.0% alpha)
+    - Centennial: 14.00 , Mash at 0 min (10.0% alpha)
+  Yeast:
+    - Cali Ale (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.60  Mash
+    - Calcium Chloride (CaCl2): 2.00  Mash
+    - Canning Salt (NaCl): 0.50  Mash
+    - Chalk (CaCO3): 4.70  Mash
+    - Epsom Salt (MgSO4): 3.10  Mash
+    - Gypsum (CaSO4): 3.10  Mash
+    - Lactic Acid: 5.00  Mash
+
+Mash Schedule:
+  - High fermentability plus mash out
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 10 min at 0.0 
+
+Recipe Notes:
+6.7%, 55IBU, 10SRM, FG1.012
+========================================================================
+
+Recipe: Spruce Tip Porter
+Author: @chrisrbarrett
+Style: American Porter and Stout - American Porter
+Batch Size: 21.00 L
+Boil Size: 28.48 L
+Boil Time: 60 min
+OG: 1.058
+FG: 1.015
+ABV: 5.6%
+IBU: 35.0
+SRM/EBC: 25.5
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 2.50  from Canada
+    - Maris Otter Malt: 2.00  from UK
+    - Biscuit: 0.50  from Germany
+    - Crystal Light: 0.30  from UK
+    - Coffee Malt: 0.25  from UK
+    - BEST Chocolate: 0.17  from Germany
+  Hops:
+    - Amarillo: 28.00 , Aroma at 90 min (9.2% alpha)
+    - Pacifica: 28.00 , Boil at 60 min (5.5% alpha)
+    - Amarillo: 28.00 , Boil at 10 min (9.2% alpha)
+  Yeast:
+    - SafAle English Ale (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Spruce Shoots: 150.00  Mash
+    - Calcium Chloride (CaCl2): 5.70  Mash
+    - Epsom Salt (MgSO4): 5.00  Mash
+    - Gypsum (CaSO4): 5.70  Mash
+    - Spruce Shoots: 60.00  Boil
+
+Mash Schedule:
+  - Regular Mash
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+========================================================================
+
+Recipe: Julius Clone
+Author: @chrisrbarrett
+Style: IPA - Hazy IPA (New England / NEIPA)
+Batch Size: 21.00 L
+Boil Size: 28.48 L
+Boil Time: 60 min
+OG: 1.063
+FG: 1.017
+ABV: 6.0%
+IBU: 73.9
+SRM/EBC: 5.8
+
+Ingredients:
+  Fermentables:
+    - Pale Malt, 2-Row: 2.75  from US
+    - Pale Malt, Golden Promise: 2.25  from United Kingdom
+    - Carapils: 0.50  from US
+    - Aromatic Malt: 0.35  from US
+    - Dextrose: 0.10  from US
+  Hops:
+    - Warrior: 14.00 , Boil at 60 min (15.0% alpha)
+    - Citra: 84.00 , Aroma at 30 min (13.5% alpha)
+    - Apollo: 42.00 , Aroma at 30 min (17.0% alpha)
+    - Apollo: 14.00 , Boil at 20 min (17.0% alpha)
+    - Citra: 21.00 , Boil at 15 min (13.5% alpha)
+    - Warrior: 14.00 , Boil at 15 min (15.0% alpha)
+    - Apollo: 14.00 , Boil at 10 min (17.0% alpha)
+    - Citra: 128.00 , Dry Hop at 4 min (13.5% alpha)
+    - Citra: 42.00 , Dry Hop at 4 min (13.5% alpha)
+  Yeast:
+    - SafAle English Ale (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 2.70  Mash
+    - Epsom Salt (MgSO4): 4.90  Mash
+    - Gypsum (CaSO4): 9.10  Mash
+    - Lactic Acid: 5.00  Mash
+
+Mash Schedule:
+  - Regular Mash
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 20 min at 0.0 
+
+Recipe Notes:
+ABV – 6.2%
+IBU – Around 70 perceived?
+SRM – 5.9
+========================================================================
+
+Recipe: Stayin' Alive Maibock
+Author: @chrisrbarrett
+Style: Pale Malty European Lager - Helles Bock
+Batch Size: 21.00 L
+Boil Size: 29.27 L
+Boil Time: 70 min
+OG: 1.065
+FG: 1.014
+ABV: 6.8%
+IBU: 29.3
+SRM/EBC: 10.0
+
+Ingredients:
+  Fermentables:
+    - Pilsner: 4.00  from Germany
+    - Munich I: 1.00  from Germany
+    - Caramunich I: 0.50  from Germany
+    - Melanoidin: 0.50  from Germany
+  Hops:
+    - Perle: 28.00 , Boil at 60 min (8.0% alpha)
+    - Sterling: 14.00 , Boil at 5 min (7.5% alpha)
+    - Sterling: 14.00 , Mash at 0 min (7.5% alpha)
+  Yeast:
+    - Krispy (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 4.95  Mash
+    - Epsom Salt (MgSO4): 4.68  Mash
+    - Gypsum (CaSO4): 4.95  Mash
+    - Calcium Chloride (CaCl2): 0.55  Sparge
+    - Epsom Salt (MgSO4): 0.52  Sparge
+    - Gypsum (CaSO4): 0.55  Sparge
+
+Mash Schedule:
+  - High fermentability
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Started with clone of Rogue Dead Guy ale for Spring and swapped half the crystal40 for aromatic malt (now melanoidin) to push it toward the standard colour and up the malt character a touch.  Looking at sterling for this recipe someday or perhaps saphir.
+========================================================================
+
+Recipe: Apple Ale
+Author: @chrisrbarrett
+Style: Fruit Beer - Fruit Beer
+Batch Size: 21.00 L
+Boil Size: 28.44 L
+Boil Time: 60 min
+OG: 1.050
+FG: 1.008
+ABV: 5.5%
+IBU: 18.0
+SRM/EBC: 11.8
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 4.00  from Canada
+    - Oak Smoked Wheat Malt: 0.50  from Germany
+    - Maple Syrup: 0.25  from US
+    - Chocolate Wheat: 0.10  from Germany
+  Hops:
+    - East Kent Goldings (EKG): 28.00 , Boil at 60 min (5.0% alpha)
+    - East Kent Goldings (EKG): 28.00 , Aroma at 60 min (5.0% alpha)
+  Yeast:
+    - American Ale II (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.60  Mash
+    - Calcium Chloride (CaCl2): 1.90  Mash
+    - Canning Salt (NaCl): 1.90  Mash
+    - Chalk (CaCO3): 0.60  Mash
+    - Epsom Salt (MgSO4): 4.80  Mash
+    - Gypsum (CaSO4): 7.60  Mash
+    - Phosphoric Acid: 10.00  Mash
+    - Apple: 2.00  Flameout
+    - Apple: 2.00  Secondary
+    - Cinnamon Stick: 1.00  Secondary
+
+Mash Schedule:
+  - Universal Mash
+      * Glucan/Protein Rest: 15 min at 0.0 
+      * Saccrification: 45 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+========================================================================
+
+Recipe: L'Achoo IPA
+Author: @chrisrbarrett
+Style: IPA - Belgian IPA
+Batch Size: 21.00 L
+Boil Size: 28.72 L
+Boil Time: 60 min
+OG: 1.057
+FG: 1.008
+ABV: 6.4%
+IBU: 46.4
+SRM/EBC: 7.9
+
+Ingredients:
+  Fermentables:
+    - Pilsner: 2.00  from Germany
+    - Vienna Malt: 2.00  from Germany
+    - Victory Malt (biscuit): 0.50  from US
+    - Candi Syrup, Simplicity: 0.45  from US
+    - Chateau Biscuit: 0.25  from Belgium
+  Hops:
+    - Vic Secret: 28.00 , Aroma at 90 min (15.5% alpha)
+    - Vic Secret: 28.00 , Aroma at 60 min (15.5% alpha)
+    - Motueka: 28.00 , Boil at 55 min (7.0% alpha)
+    - Vic Secret: 14.00 , Boil at 5 min (15.5% alpha)
+    - Vic Secret: 84.00 , Dry Hop at 1 min (15.5% alpha)
+    - Vic Secret: 14.00 , Mash at 0 min (15.5% alpha)
+  Yeast:
+    - Ardennes Ale (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.60  Mash
+    - Calcium Chloride (CaCl2): 1.80  Mash
+    - Canning Salt (NaCl): 1.80  Mash
+    - Chalk (CaCO3): 0.60  Mash
+    - Epsom Salt (MgSO4): 4.60  Mash
+    - Gypsum (CaSO4): 7.20  Mash
+    - Phosphoric Acid: 10.00  Mash
+
+Mash Schedule:
+  - High fermentability plus mash out
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 10 min at 0.0 
+
+Recipe Notes:
+Starting from scratch the idea is new world hops in an Ardennes yeast profile beer.  SRM 8, ABV 6.5, IBU 65.
+========================================================================
+
+Recipe: It's a Keeper
+Author: @ron.pattinson
+Style: Strong British Ale - Old Ale
+Batch Size: 16.00 L
+Boil Size: 23.51 L
+Boil Time: 60 min
+OG: 1.067
+FG: 1.018
+ABV: 6.4%
+IBU: 43.7
+SRM/EBC: 18.1
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 2.50  from Canada
+    - Vienna Malt: 1.00  from Germany
+    - Corn, Flaked: 0.50  from US
+    - Crystal Dark: 0.50  from UK
+    - Pale Malt, 6-Row: 0.50  from US
+  Hops:
+    - Northern Brewer: 14.00 , Boil at 55 min (8.5% alpha)
+    - Northern Brewer: 14.00 , Boil at 25 min (8.5% alpha)
+    - Fuggles: 28.00 , Boil at 15 min (4.5% alpha)
+    - East Kent Goldings (EKG): 28.00 , Boil at 5 min (5.0% alpha)
+  Yeast:
+    - SafAle English Ale (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.60  Mash
+    - Calcium Chloride (CaCl2): 2.00  Mash
+    - Canning Salt (NaCl): 2.00  Mash
+    - Chalk (CaCO3): 0.40  Mash
+    - Epsom Salt (MgSO4): 1.80  Mash
+    - Gypsum (CaSO4): 1.70  Mash
+    - Whirlfloc: 0.50  Boil
+
+Mash Schedule:
+  - Medium fermentability
+      * Sacc.: 15 min at 0.0 
+      * Dextrinization: 45 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Originally based on Barclay Perkins 1936 KK (draft version).  Tuned up a little for bottling.
+========================================================================
+
+Recipe: Raspberry Gose
+Author: @chrisrbarrett
+Style: European Sour Ale - Gose
+Batch Size: 21.00 L
+Boil Size: 27.19 L
+Boil Time: 45 min
+OG: 1.051
+FG: 1.010
+ABV: 5.4%
+IBU: 8.4
+SRM/EBC: 3.4
+
+Ingredients:
+  Fermentables:
+    - Pilsner: 2.00  from Germany
+    - Wheat Malt: 2.00  from Canada
+    - Carapils/Carafoam: 0.50  from Germany
+    - Milk Sugar (Lactose): 0.10  from US
+  Hops:
+    - Cluster: 14.00 , Boil at 45 min (5.5% alpha)
+  Yeast:
+    - Voss Kveik (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Raspberries: 0.70  Mash
+    - Calcium Chloride (CaCl2): 1.20  Mash
+    - Canning Salt (NaCl): 1.10  Mash
+    - Epsom Salt (MgSO4): 0.50  Mash
+    - Gypsum (CaSO4): 0.60  Mash
+    - Lactic Acid: 15.00  Mash
+    - Salt: 20.00  Flameout
+    - Raspberries: 1.50  Secondary
+
+Mash Schedule:
+  - Universal Mash
+      * Glucan/Protein Rest: 15 min at 0.0 
+      * Saccrification: 45 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+- Make 1L starter with 100 billion cells of lactobacillus (2 renew life ultimate tablets) using 100g of DME.  Rest for 24 hours around 35C, don't stir (don't oxygenate).
+- Adjust mash water to pH of around 5.0 to kickstart souring (20mL of lactic acid @ 88%), targeting 4.5 with grain.
+- Once mash is complete, bring to boil for 10 minutes to kill anything leftover from the grain mash.
+- Cool to around 35 C and pitch starter (target is 200 billion cells, if lower add more capsules) in the 27L of wort.
+- Allow lacto to acidify for the next 48 hours, trying to maintain 35 C in temperature over that period.
+- Target is pH is 3.2.
+========================================================================
+
+Recipe: Pillowfort
+Author: @chrisrbarrett
+Style: Strong American Ale - Double IPA
+Batch Size: 21.00 L
+Boil Size: 27.43 L
+Boil Time: 45 min
+OG: 1.079
+FG: 1.016
+ABV: 8.2%
+IBU: 53.0
+SRM/EBC: 5.4
+
+Ingredients:
+  Fermentables:
+    - Pale Malt, 2-Row: 2.50  from US
+    - Pilsner: 2.40  from Germany
+    - Golden Naked Oats: 0.73  from UK
+    - Wheat Red Malt: 0.73  from US
+    - Carapils: 0.34  from US
+    - Barley, Flaked: 0.25  from US
+    - Dextrose: 0.25  from US
+    - Maltodextrin: 0.25  from US
+    - Rice Hulls: 0.17  from US
+  Hops:
+    - Idaho #7: 140.00 , Aroma at 75 min (13.0% alpha)
+    - Citra: 56.00 , Dry Hop at 5 min (13.5% alpha)
+    - Eclipse: 160.00 , Dry Hop at 3 min (17.2% alpha)
+    - Citra: 56.00 , Dry Hop at 2 min (24.4% alpha)
+    - Azacca: 14.00 , Mash at 0 min (15.0% alpha)
+  Yeast:
+    - Foggy London Ale (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 2.80  Mash
+    - Epsom Salt (MgSO4): 5.20  Mash
+    - Gypsum (CaSO4): 9.60  Mash
+    - Lactic Acid: 5.00  Mash
+    - Whirlfloc: 0.85  Boil
+
+Mash Schedule:
+  - Medium fermentability
+      * Med. Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Clone
+========================================================================
+
+Recipe: Maple White Stout
+Author: @chrisrbarrett
+Style: Specialty Beer - Experimental Beer
+Batch Size: 21.00 L
+Boil Size: 28.48 L
+Boil Time: 60 min
+OG: 1.059
+FG: 1.014
+ABV: 5.8%
+IBU: 28.0
+SRM/EBC: 5.0
+
+Ingredients:
+  Fermentables:
+    - Pale Malt, 2-Row: 4.00  from US
+    - Rolled Oats: 0.50 
+    - Wheat Malt: 0.35  from Canada
+    - Carapils/Carafoam: 0.25  from Germany
+    - Honey Malt: 0.25  from Canada
+    - Milk Sugar (Lactose): 0.25  from US
+  Hops:
+    - Bravo: 14.00 , Boil at 45 min (15.5% alpha)
+    - Willamette: 14.00 , Boil at 10 min (5.5% alpha)
+    - Willamette: 14.00 , Mash at 0 min (5.5% alpha)
+  Yeast:
+    - SafAle English Ale (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 0.30  Mash
+    - Canning Salt (NaCl): 0.30  Mash
+    - Epsom Salt (MgSO4): 0.40  Mash
+    - Gypsum (CaSO4): 0.50  Mash
+    - Lactic Acid: 3.00  Mash
+    - Cacao Nibs: 0.17  Secondary
+    - Coffee: 0.12  Secondary
+    - Maple Syrup: 0.25  Secondary
+    - Vanilla Paste: 2.00  Secondary
+
+Mash Schedule:
+  - Regular Mash
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+========================================================================
+
+Recipe: Blackberry Cake Sour
+Author: @chrisrbarrett
+Style: American Wild Ale - Mixed-Fermentation Sour Beer
+Batch Size: 21.00 L
+Boil Size: 27.19 L
+Boil Time: 45 min
+OG: 1.052
+FG: 1.011
+ABV: 5.3%
+IBU: 6.7
+SRM/EBC: 3.6
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 4.00  from Canada
+    - Carapils/Carafoam: 0.50  from Germany
+    - Oats, Flaked: 0.50  from US
+    - Wheat Flaked: 0.50  from US
+    - Milk Sugar (Lactose): 0.40  from US
+  Hops:
+    - Idaho #7: 28.00 , Aroma at 60 min (13.0% alpha)
+    - Idaho #7: 14.00 , Aroma at 30 min (13.0% alpha)
+    - Idaho #7: 56.00 , Dry Hop at 5 min (12.3% alpha)
+    - Idaho #7: 14.00 , Mash at 0 min (13.0% alpha)
+  Yeast:
+    - Safale American (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 1.10  Mash
+    - Canning Salt (NaCl): 1.00  Mash
+    - Epsom Salt (MgSO4): 0.50  Mash
+    - Gypsum (CaSO4): 0.50  Mash
+    - Lactic Acid: 20.00  Mash
+    - Blackberry Puree: 2.00  Secondary
+    - Vanilla Bean: 2.00  Secondary
+
+Mash Schedule:
+  - High fermentability
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+- Make 1L starter with 100 billion cells of lactobacillus (2 renew life ultimate tablets) using 100g of DME.  Rest for 24 hours around 35C, don't stir (don't oxygenate).
+- Adjust mash water to pH of around 5.0 to kickstart souring (20mL of lactic acid @ 88%), targeting 4.5 with grain.
+- Once mash is complete, bring to boil for 10 minutes to kill anything leftover from the grain mash.
+- Cool to around 35 C and pitch starter (target is 200 billion cells, if lower add more capsules) in the 27L of wort.
+- Allow lacto to acidify for the next 48 hours, trying to maintain 35 C in temperature over that period.
+- Target is pH is 3.2.
+========================================================================
+
+Recipe: Carolyn's Kettle Sour IPA
+Author: @chrisrbarrett
+Style: American Wild Ale - Mixed-Fermentation Sour Beer
+Batch Size: 21.00 L
+Boil Size: 27.19 L
+Boil Time: 45 min
+OG: 1.046
+FG: 1.006
+ABV: 5.3%
+IBU: 4.3
+SRM/EBC: 3.6
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 4.00  from Canada
+    - Carapils/Carafoam: 0.50  from Germany
+    - Oats, Flaked: 0.50  from US
+    - Wheat Flaked: 0.50  from US
+  Hops:
+    - Idaho #7: 28.00 , Aroma at 60 min (13.0% alpha)
+    - Idaho #7: 84.00 , Dry Hop at 5 min (12.3% alpha)
+  Yeast:
+    - Safale American (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 1.10  Mash
+    - Canning Salt (NaCl): 1.00  Mash
+    - Epsom Salt (MgSO4): 0.50  Mash
+    - Gypsum (CaSO4): 0.50  Mash
+    - Lactic Acid: 15.00  Mash
+    - Whirlfloc: 0.50  Boil
+
+Mash Schedule:
+  - High fermentability plus mash out
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+- Make 1L starter with 100 billion cells of lactobacillus (2 renew life ultimate tablets) using 100g of DME.  Rest for 24 hours around 40C, don't stir (don't oxygenate).
+- Adjust mash water to pH of around 5.0 to kickstart souring (20mL of lactic acid @ 88%), targeting 4.5 with grain.
+- Once mash is complete, bring to boil for 10 minutes to kill anything leftover from the grain mash.
+- Cool to around 40C and pitch starter (target is 200 billion cells, if lower add more capsules) in the 27L of wort.
+- Allow lacto to acidify for the next 48 hours, trying to maintain 35 C in temperature over that period.
+- Target is pH is 3.2.
+========================================================================
+
+Recipe: Hors de Prix Grisette
+Author: @chrisrbarrett
+Style: Strong Belgian Ale - Saison
+Batch Size: 21.00 L
+Boil Size: 29.27 L
+Boil Time: 70 min
+OG: 1.036
+FG: 0.999
+ABV: 4.9%
+IBU: 18.9
+SRM/EBC: 3.4
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 2.50  from Canada
+    - Wheat Flaked: 0.50  from US
+    - Wheat Malt Dark: 0.50  from Germany
+  Hops:
+    - Hallertau Blanc: 42.00 , Aroma at 60 min (10.5% alpha)
+    - East Kent Goldings (EKG): 14.00 , Boil at 55 min (5.0% alpha)
+    - East Kent Goldings (EKG): 14.00 , Boil at 5 min (5.0% alpha)
+    - Hallertau Blanc: 14.00 , Mash at 0 min (10.5% alpha)
+  Yeast:
+    - Spooky Saison (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.60  Mash
+    - Calcium Chloride (CaCl2): 1.10  Mash
+    - Canning Salt (NaCl): 1.10  Mash
+    - Chalk (CaCO3): 0.60  Mash
+    - Epsom Salt (MgSO4): 4.60  Mash
+    - Gypsum (CaSO4): 9.20  Mash
+    - Phosphoric Acid: 20.00  Mash
+
+Mash Schedule:
+  - Universal Mash
+      * Glucan/Protein Rest: 20 min at 0.0 
+      * Saccrification: 40 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Adjust yeast for character as you like.
+========================================================================
+
+Recipe: Laundry Ale
+Author: @chrisrbarrett
+Style: Pale American Ale - American Pale Ale
+Batch Size: 21.00 L
+Boil Size: 27.19 L
+Boil Time: 45 min
+OG: 1.052
+FG: 1.012
+ABV: 5.2%
+IBU: 38.9
+SRM/EBC: 6.0
+
+Ingredients:
+  Fermentables:
+    - Pale Malt, Maris Otter: 4.50  from UK
+    - Caramel / Crystal 40L: 0.20  from American
+  Hops:
+    - Cascade: 14.00 , Aroma at 60 min (6.9% alpha)
+    - Cascade: 28.00 , Boil at 55 min (6.9% alpha)
+    - Cascade: 28.00 , Aroma at 30 min (6.9% alpha)
+    - Cascade: 28.00 , Boil at 15 min (6.9% alpha)
+    - Cascade: 84.00 , Dry Hop at 5 min (6.9% alpha)
+    - Cascade: 14.00 , Mash at 0 min (6.9% alpha)
+  Yeast:
+    - American Ale II (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 1.00  Mash
+    - Calcium Chloride (CaCl2): 2.30  Mash
+    - Chalk (CaCO3): 0.80  Mash
+    - Epsom Salt (MgSO4): 4.60  Mash
+    - Gypsum (CaSO4): 9.70  Mash
+    - Phosphoric Acid: 10.00  Mash
+    - Whirlfloc: 1.00  Boil
+
+Mash Schedule:
+  - High fermentability
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+All grain clone of Anchor Liberty Ale.
+========================================================================
+
+Recipe: Beetrix Saison
+Author: @chrisrbarrett
+Style: Strong Belgian Ale - Saison
+Batch Size: 21.00 L
+Boil Size: 29.27 L
+Boil Time: 70 min
+OG: 1.048
+FG: 1.004
+ABV: 5.8%
+IBU: 20.1
+SRM/EBC: 3.2
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 2.50  from Canada
+    - Pilsner: 2.00  from Germany
+  Hops:
+    - Citra: 7.00 , Aroma at 75 min (13.5% alpha)
+    - Citra: 7.00 , Boil at 60 min (13.5% alpha)
+    - Citra: 28.00 , Dry Hop at 1 min (24.4% alpha)
+    - Citra: 14.00 , Mash at 0 min (13.5% alpha)
+  Yeast:
+    - French Saison (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 2.50  Mash
+    - Canning Salt (NaCl): 0.80  Mash
+    - Epsom Salt (MgSO4): 1.90  Mash
+    - Gypsum (CaSO4): 2.00  Mash
+    - Phosphoric Acid: 20.00  Mash
+    - Roast Beets: 500.00  Mash
+    - Whirlfloc: 0.50  Boil
+    - Boiled Beets: 150.00  Secondary
+
+Mash Schedule:
+  - High fermentability plus mash out
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Single hop saison with beets in the mash and in secondary.
+========================================================================
+
+Recipe: Saison w/Brett
+Author: @chrisrbarrett
+Style: American Wild Ale - Brett Beer
+Batch Size: 16.00 L
+Boil Size: 24.06 L
+Boil Time: 70 min
+OG: 1.060
+FG: 1.011
+ABV: 6.4%
+IBU: 29.3
+SRM/EBC: 5.2
+
+Ingredients:
+  Fermentables:
+    - Pilsner: 2.00  from Germany
+    - Munich I: 1.00  from Germany
+    - Vienna Malt: 0.50  from Germany
+    - Wheat Red Malt: 0.50  from US
+    - Oak Smoked Wheat Malt: 0.25  from Germany
+  Hops:
+    - Pacifica: 28.00 , Boil at 70 min (5.5% alpha)
+    - Pacifica: 14.00 , Boil at 5 min (5.5% alpha)
+    - Moutere: 84.00 , Dry Hop at 1 min (18.0% alpha)
+    - Pacifica: 14.00 , Mash at 0 min (5.5% alpha)
+  Yeast:
+    - Brett Q (Other, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.50  Mash
+    - Calcium Chloride (CaCl2): 1.00  Mash
+    - Canning Salt (NaCl): 0.90  Mash
+    - Chalk (CaCO3): 0.50  Mash
+    - Epsom Salt (MgSO4): 3.90  Mash
+    - Gypsum (CaSO4): 7.80  Mash
+    - Phosphoric Acid: 10.00  Mash
+
+Mash Schedule:
+  - Protein rest plus beta-glucanase rest with mash out
+      * Glucanase: 15 min at 0.0 
+      * Protein Rest: 15 min at 0.0 
+      * Saccrification: 45 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+========================================================================
+
+Recipe: Saison Alcan
+Author: @chrisrbarrett
+Style: Strong Belgian Ale - Saison
+Batch Size: 16.00 L
+Boil Size: 24.06 L
+Boil Time: 70 min
+OG: 1.049
+FG: 1.004
+ABV: 5.9%
+IBU: 29.2
+SRM/EBC: 4.7
+
+Ingredients:
+  Fermentables:
+    - Pilsner: 2.00  from Germany
+    - Munich II: 0.50  from Germany
+    - Vienna Malt: 0.50  from Germany
+    - Wheat Malt Dark: 0.50  from Germany
+  Hops:
+    - East Kent Goldings (EKG): 28.00 , Boil at 70 min (5.0% alpha)
+    - Styrian Goldings: 14.00 , Boil at 5 min (5.4% alpha)
+    - Styrian Goldings: 14.00 , Mash at 0 min (5.4% alpha)
+  Yeast:
+    - Safale Belgian-Saison (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.50  Mash
+    - Calcium Chloride (CaCl2): 0.90  Mash
+    - Canning Salt (NaCl): 0.80  Mash
+    - Chalk (CaCO3): 0.40  Mash
+    - Epsom Salt (MgSO4): 3.50  Mash
+    - Gypsum (CaSO4): 7.00  Mash
+    - Phosphoric Acid: 10.00  Mash
+
+Mash Schedule:
+  - Protein rest plus beta-glucanase rest with mash out
+      * Glucanase: 15 min at 0.0 
+      * Protein Rest: 15 min at 0.0 
+      * Saccrification: 45 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+========================================================================
+
+Recipe: New Sun Helles
+Author: @chrisrbarrett
+Style: Pale Malty European Lager - Munich Helles
+Batch Size: 21.00 L
+Boil Size: 28.85 L
+Boil Time: 65 min
+OG: 1.044
+FG: 1.005
+ABV: 5.1%
+IBU: 18.5
+SRM/EBC: 3.8
+
+Ingredients:
+  Fermentables:
+    - Pilsner: 3.50  from Pakenham
+    - Vienna Malt: 0.50  from Germany
+    - Victory Malt: 0.10  from US
+  Hops:
+    - Loral: 24.00 , Aroma at 60 min (11.5% alpha)
+    - Loral: 24.00 , Boil at 15 min (11.5% alpha)
+  Yeast:
+    - Krispy (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 5.60  Mash
+    - Epsom Salt (MgSO4): 4.90  Mash
+    - Gypsum (CaSO4): 5.70  Mash
+    - Amylase Enzyme: 2.80  Primary
+
+Mash Schedule:
+  - Regular Mash
+      * Saccrification: 45 min at 0.0 
+      * Increase Yield: 15 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Fake lager for early summer drinking.
+========================================================================
+
+Recipe: Apricot Saison
+Author: @chrisrbarrett
+Style: Strong Belgian Ale - Saison
+Batch Size: 21.00 L
+Boil Size: 29.27 L
+Boil Time: 70 min
+OG: 1.044
+FG: 0.996
+ABV: 6.3%
+IBU: 29.4
+SRM/EBC: 7.2
+
+Ingredients:
+  Fermentables:
+    - Pilsner: 1.50  from Pakenham
+    - Munich Light: 1.00  from Canada
+    - Spelt Malt: 1.00  from Germany
+    - Wheat Red Malt: 0.50  from US
+    - Chocolate Wheat: 0.03  from Germany
+  Hops:
+    - Cashmere: 14.00 , Boil at 60 min (8.5% alpha)
+    - Cashmere: 28.00 , Aroma at 60 min (8.5% alpha)
+    - Cashmere: 14.00 , Boil at 10 min (8.5% alpha)
+    - Cashmere: 28.00 , Mash at 0 min (8.5% alpha)
+  Yeast:
+    - Belle Saison (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.70  Mash
+    - Calcium Chloride (CaCl2): 1.20  Mash
+    - Canning Salt (NaCl): 1.20  Mash
+    - Chalk (CaCO3): 0.60  Mash
+    - Epsom Salt (MgSO4): 5.10  Mash
+    - Gypsum (CaSO4): 10.10  Mash
+    - Lactic Acid: 5.00  Mash
+    - Apricots (Dried): 500.00  Boil
+    - White Peppercorns: 1.00  Flameout
+    - White Peppercorns: 0.50  Primary
+    - Apricot Puree: 1.39  Secondary
+
+Mash Schedule:
+  - Universal Mash
+      * Glucan/Protein Rest: 15 min at 0.0 
+      * Saccrification: 45 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+========================================================================
+
+Recipe: Val d'Or Ale
+Author: @chrisrbarrett
+Style: American Wild Ale - Brett Beer
+Batch Size: 16.00 L
+Boil Size: 24.06 L
+Boil Time: 70 min
+OG: 1.047
+FG: 1.001
+ABV: 6.0%
+IBU: 30.9
+SRM/EBC: 6.6
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 1.50  from Canada
+    - Pilsner: 0.80  from Germany
+    - Carapils/Carafoam: 0.35  from Germany
+    - Munich I: 0.35  from Germany
+    - Candi Syrup, Simplicity: 0.25  from US
+    - Crystal Light: 0.20  from UK
+  Hops:
+    - Hallertauer Hersbrucker: 14.00 , Boil at 60 min (4.0% alpha)
+    - Styrian Goldings: 14.00 , Boil at 60 min (5.4% alpha)
+    - Hallertauer Hersbrucker: 14.00 , Boil at 20 min (4.0% alpha)
+    - Styrian Goldings: 28.00 , Dry Hop at 5 min (5.4% alpha)
+    - Styrian Goldings: 14.00 , Mash at 0 min (5.4% alpha)
+  Yeast:
+    - Bastogne Belgian Ale (Ale, Liquid) 1.00 
+    - Brettanomyces Bruxellensis (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.60  Mash
+    - Calcium Chloride (CaCl2): 1.50  Mash
+    - Canning Salt (NaCl): 1.40  Mash
+    - Chalk (CaCO3): 0.40  Mash
+    - Epsom Salt (MgSO4): 3.70  Mash
+    - Gypsum (CaSO4): 5.80  Mash
+    - Phosphoric Acid: 5.00  Mash
+    - Whirlfloc: 0.58  Boil
+
+Mash Schedule:
+  - High fermentability
+      * Saccrification: 10 min at 0.0 
+      * Saccrification: 25 min at 0.0 
+      * Dextrinization: 30 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+Targets should be; 1.055 OG, 7.8 SRM and 35 IBU.
+========================================================================
+
+Recipe: Innismar Harvest Ale
+Author: @chrisrbarrett
+Style: Pale Commonwealth Beer - English IPA
+Batch Size: 21.00 L
+Boil Size: 28.44 L
+Boil Time: 60 min
+OG: 1.057
+FG: 1.015
+ABV: 5.4%
+IBU: 41.5
+SRM/EBC: 11.5
+
+Ingredients:
+  Fermentables:
+    - Pale Malt, Maris Otter: 4.50  from UK
+    - Crystal Light: 0.75  from UK
+  Hops:
+    - Target: 28.00 , Boil at 60 min (11.0% alpha)
+    - Loyalist Hops: 3.20 , Boil at 30 min (1.0% alpha)
+    - Loyalist Hops: 3.20 , Boil at 29 min (1.0% alpha)
+    - Loyalist Hops: 3.20 , Boil at 28 min (1.0% alpha)
+    - Loyalist Hops: 3.20 , Boil at 27 min (1.0% alpha)
+    - Loyalist Hops: 3.20 , Boil at 26 min (1.0% alpha)
+    - Loyalist Hops: 3.20 , Boil at 25 min (1.0% alpha)
+    - Loyalist Hops: 3.20 , Boil at 24 min (1.0% alpha)
+    - Loyalist Hops: 3.20 , Boil at 23 min (1.0% alpha)
+    - Loyalist Hops: 3.20 , Boil at 22 min (1.0% alpha)
+    - Loyalist Hops: 3.20 , Boil at 21 min (1.0% alpha)
+    - Loyalist Hops: 3.20 , Boil at 20 min (1.0% alpha)
+    - Loyalist Hops: 3.20 , Boil at 19 min (1.0% alpha)
+    - Loyalist Hops: 3.20 , Boil at 18 min (1.0% alpha)
+    - Loyalist Hops: 3.20 , Boil at 17 min (1.0% alpha)
+    - Loyalist Hops: 3.20 , Boil at 16 min (1.0% alpha)
+    - Loyalist Hops: 6.40 , Boil at 15 min (1.0% alpha)
+    - Loyalist Hops: 6.40 , Boil at 14 min (1.0% alpha)
+    - Loyalist Hops: 6.40 , Boil at 13 min (1.0% alpha)
+    - Loyalist Hops: 6.40 , Boil at 12 min (1.0% alpha)
+    - Loyalist Hops: 6.40 , Boil at 11 min (1.0% alpha)
+    - Loyalist Hops: 6.40 , Boil at 10 min (1.0% alpha)
+    - Loyalist Hops: 6.40 , Boil at 9 min (1.0% alpha)
+    - Loyalist Hops: 6.40 , Boil at 8 min (1.0% alpha)
+    - Loyalist Hops: 6.40 , Boil at 7 min (1.0% alpha)
+    - Loyalist Hops: 6.40 , Boil at 6 min (1.0% alpha)
+    - Loyalist Hops: 6.40 , Boil at 5 min (1.0% alpha)
+    - Loyalist Hops: 6.40 , Boil at 4 min (1.0% alpha)
+    - Loyalist Hops: 6.40 , Boil at 3 min (1.0% alpha)
+    - Loyalist Hops: 6.40 , Boil at 2 min (1.0% alpha)
+    - Loyalist Hops: 6.40 , Boil at 1 min (1.0% alpha)
+  Yeast:
+    - SafAle English Ale (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.70  Mash
+    - Calcium Chloride (CaCl2): 2.00  Mash
+    - Canning Salt (NaCl): 1.90  Mash
+    - Chalk (CaCO3): 0.60  Mash
+    - Epsom Salt (MgSO4): 5.00  Mash
+    - Gypsum (CaSO4): 7.70  Mash
+
+Mash Schedule:
+  - Universal Mash
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+========================================================================
+
+Recipe: Dialed In Clone
+Author: @chrisrbarrett
+Batch Size: 21.00 L
+Boil Size: 28.48 L
+Boil Time: 60 min
+OG: 1.067
+FG: 1.016
+ABV: 8.5%
+IBU: 49.3
+SRM/EBC: 5.2
+
+Ingredients:
+  Fermentables:
+    - Pilsner: 5.30  from Germany
+    - Wheat Flaked: 0.41  from US
+    - Caramalt Malt: 0.28  from UK
+    - Carapils/Carafoam: 0.28  from Germany
+    - Wine Must: 1.00 
+  Hops:
+    - Target: 42.00 , Boil at 60 min (11.0% alpha)
+    - Nelson Sauvin: 142.00 , Dry Hop at 5 min (12.0% alpha)
+    - Galaxy: 28.00 , Dry Hop at 5 min (16.4% alpha)
+  Yeast:
+    - London Ale III (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Calcium Chloride (CaCl2): 2.80  Mash
+    - Epsom Salt (MgSO4): 5.10  Mash
+    - Gypsum (CaSO4): 9.30  Mash
+
+Mash Schedule:
+  - Regular Mash
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
+
+Recipe Notes:
+https://beerandbrewing.com/homebrew-recipe-trilliums-dialed-in-ipa-with-wine-grape-must/
+Batch size: 5 gallons (19 liters)
+Brewhouse efficiency: 72%
+OG: 1.074
+FG: 1.017
+IBUs: 35
+ABV: 7.5% (plus the contribution of the wine-must addition)
+========================================================================
+
+Recipe: Fruit Beer Base
+Author: @chrisrbarrett
+Style: European Sour Ale - Fruit Lambic
+Batch Size: 17.00 L
+Boil Size: 23.02 L
+Boil Time: 45 min
+OG: 1.053
+FG: 1.011
+ABV: 5.5%
+IBU: 6.3
+SRM/EBC: 3.7
+
+Ingredients:
+  Fermentables:
+    - 2-Row Malt : 2.00  from Canada
+    - Wheat Malt: 1.50  from Canada
+    - Carapils/Carafoam: 0.50  from Germany
+    - Milk Sugar (Lactose): 0.07  from US
+  Hops:
+    - Hallertauer Mittelfrueh: 14.00 , Boil at 30 min (4.0% alpha)
+  Yeast:
+    - Voss Kveik (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Fruit: 0.50  Mash
+    - Calcium Chloride (CaCl2): 1.20  Mash
+    - Canning Salt (NaCl): 1.10  Mash
+    - Epsom Salt (MgSO4): 0.50  Mash
+    - Gypsum (CaSO4): 0.60  Mash
+    - Lactic Acid: 15.00  Mash
+    - Fruit: 1.50  Secondary
+
+Mash Schedule:
+  - High fermentability
+      * Saccrification: 60 min at 0.0 
+
+Recipe Notes:
+Base recipe for any fruited and naturally soured beer requiring 6 months of secondary.
+========================================================================
+
+Recipe: Pliny the Toddler
+Author: @chrisrbarrett
+Style: IPA - Specialty IPA
+Batch Size: 21.00 L
+Boil Size: 27.19 L
+Boil Time: 45 min
+OG: 1.044
+FG: 1.010
+ABV: 4.5%
+IBU: 37.8
+SRM/EBC: 4.5
+
+Ingredients:
+  Fermentables:
+    - Vienna Malt: 2.00  from Germany
+    - 2-Row Malt : 1.00  from Canada
+    - Carapils/Carafoam: 1.00  from Germany
+    - Caramel/Crystal Malt: 0.06  from US
+  Hops:
+    - Simcoe: 14.00 , Aroma at 60 min (13.0% alpha)
+    - Warrior: 14.00 , Boil at 45 min (15.0% alpha)
+    - Centennial: 14.00 , Aroma at 45 min (10.0% alpha)
+    - Chinook: 14.00 , Aroma at 30 min (13.0% alpha)
+    - Amarillo: 28.00 , Dry Hop at 5 min (9.2% alpha)
+    - Simcoe: 28.00 , Dry Hop at 5 min (13.0% alpha)
+    - Centennial: 14.00 , Dry Hop at 5 min (10.0% alpha)
+    - Chinook: 14.00 , Dry Hop at 5 min (13.0% alpha)
+    - Simcoe: 14.00 , Mash at 0 min (13.0% alpha)
+    - Warrior: 14.00 , Mash at 0 min (15.0% alpha)
+  Yeast:
+    - American Ale Yeast Blend (Ale, Liquid) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.60  Mash
+    - Calcium Chloride (CaCl2): 1.10  Mash
+    - Canning Salt (NaCl): 1.00  Mash
+    - Chalk (CaCO3): 0.50  Mash
+    - Epsom Salt (MgSO4): 4.30  Mash
+    - Gypsum (CaSO4): 8.60  Mash
+    - Phosphoric Acid: 10.00  Mash
+    - Whirlfloc: 0.50  Boil
+
+Mash Schedule:
+  - More dextrinous
+      * Temperature: 15 min at 0.0 
+      * Dextrinization: 45 min at 0.0 
+========================================================================
+
+Recipe: Punkin Patch Ale
+Author: @chrisrbarrett
+Style: Spiced Beer - Autumn Seasonal Beer
+Batch Size: 21.00 L
+Boil Size: 30.17 L
+Boil Time: 75 min
+OG: 1.053
+FG: 1.012
+ABV: 5.3%
+IBU: 25.7
+SRM/EBC: 12.0
+
+Ingredients:
+  Fermentables:
+    - Maris Otter Malt: 3.00  from UK
+    - Munich I: 1.00  from Germany
+    - Melanoidin: 0.50  from Germany
+    - Demerara Sugar: 0.20  from UK
+    - Caramunich III: 0.12  from Germany
+    - Chocolate Malt: 0.05  from UK
+  Hops:
+    - Challenger: 28.00 , Boil at 55 min (7.5% alpha)
+  Yeast:
+    - SafAle English Ale (Ale, Dry) 1.00 
+  Miscellaneous:
+    - Baking Soda (NaHCO3): 0.70  Mash
+    - Calcium Chloride (CaCl2): 2.00  Mash
+    - Canning Salt (NaCl): 1.90  Mash
+    - Chalk (CaCO3): 0.60  Mash
+    - Epsom Salt (MgSO4): 4.90  Mash
+    - Gypsum (CaSO4): 4.90  Mash
+    - Phosphoric Acid: 20.00  Mash
+    - Roast Pumpkin: 2.25  Boil
+    - Ginger Root: 2.00  Boil
+    - Pumpkin Spices: 5.00  Boil
+    - Vanilla Bean: 2.00  Secondary
+
+Mash Schedule:
+  - High fermentability
+      * Saccrification: 60 min at 0.0 
+      * Mash Out: 5 min at 0.0 
