@@ -145,15 +145,15 @@ func main() {
 }
 
 func parseRecipes(data []byte) ([]Recipe, error) {
-    var export Export
-    if err := json.Unmarshal(data, &export); err == nil {
-        return export.Data.Recipes, nil
-    }
+	var export Export
+	if err := json.Unmarshal(data, &export); err == nil {
+		return export.Data.Recipes, nil
+	}
 
-    var raw json.RawMessage
-    if err := json.Unmarshal(data, &raw); err != nil {
-        return nil, err
-    }
+	var raw json.RawMessage
+	if err := json.Unmarshal(data, &raw); err != nil {
+		return nil, err
+	}
 
 	if len(raw) == 0 {
 		return nil, errors.New("input JSON is empty")
